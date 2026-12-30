@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="920" viewBox="0 0 1040 920">
+<title>Hofbrunnen · Schnitt durch den Schacht</title>
+<defs><pattern id="brick" width="42" height="38" patternUnits="userSpaceOnUse"><rect width="42" height="38" fill="#b9b3a5"/><path d="M0 0H42M0 19H42M21 0V19M0 19V38" stroke="#f8f6ed" fill="none" stroke-width="2"/></pattern></defs>
+<rect width="1040" height="920" fill="#faf8f1"/>
+<g font-family="Segoe UI,sans-serif" fill="#243e40">
+<text x="54" y="52" font-size="29" font-weight="600">Hofbrunnen · Schachtschnitt</text>
+<text x="54" y="85" font-size="17">A01   /   Blick vom Tor   ·   Höhen in Metern ab Hofpflaster   ·   100 Einheiten pro Meter</text>
+<path d="M54 418H261V331H220V418H54M359 418V331H400V418H520" fill="url(#brick)" stroke="#726857"/>
+<path d="M220 418H261V873H220ZM359 418H400V873H359Z" fill="url(#brick)"/>
+<rect x="261" y="512" width="98" height="361" fill="#c6e0df"/>
+<path d="M261 512H359" stroke="#227e87" stroke-width="3"/>
+<path d="M226 420V177M394 420V177M214 255H406" stroke="#784c32" stroke-width="17"/>
+<path d="M184 206L310 112L436 206" fill="none" stroke="#963f26" stroke-width="12"/>
+<path d="M410 255V284H444" fill="none" stroke="#393e3d" stroke-width="6"/>
+<path d="M326 255V759M326 759L290 836H330Z" stroke="#906b46" stroke-width="3" fill="none"/>
+<path d="M358 722Q301 720 308 734L358 740Z" fill="#665f56"/>
+<circle cx="310" cy="741" r="4" fill="none" stroke="#ad7122" stroke-width="2"/>
+<path d="M260 873H360" stroke="#554d45" stroke-width="9"/>
+<g stroke="#698384" stroke-dasharray="4 4">
+<path d="M421 255H558M400 331H558M400 418H558M360 512H558M360 731H558M360 741L454 778H558M360 873H558"/>
+</g>
+<g font-size="19">
+<text x="570" y="261">+1,63   Winde und Seilrolle</text>
+<text x="570" y="337">+0,87   Oberkante der Abdeckung</text>
+<text x="570" y="424">±0,00   Innenhof</text>
+<text x="570" y="518">−0,94   Wasserlinie</text>
+<text x="570" y="737">−3,12   Vorsprung mit Unterlegscheibe</text>
+<text x="570" y="784">−3,23   Schlüsselring unter der Kante</text>
+<text x="570" y="879">−4,55   Schachtboden</text>
+</g>
+<g font-size="16" fill="#216864">
+<text x="54" y="567">Lichte Weite 0,98 m</text>
+<text x="54" y="599">Hub des Gurts 4,60 m</text>
+<text x="570" y="137" font-weight="600">AUSRÜSTUNG</text>
+<text x="570" y="169">R8-2   Kupferglocke und Schlauch</text>
+<text x="570" y="195">R8       Blasebalg und Gewicht</text>
+<text x="570" y="221">R7       Zugpferd und Geschirr</text>
+<text x="570" y="605">Das Seil trägt den Sitzgurt oder den Eimer.</text>
+<text x="570" y="633">Zwei Schläge geben das Signal zum Aufstieg.</text>
+<text x="570" y="661">Der Vorsprung ist in den Schnitt projiziert.</text>
+</g></g></svg>

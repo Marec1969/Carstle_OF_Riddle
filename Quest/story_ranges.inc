@@ -1,0 +1,6 @@
+// Generated from Storybook.md by storybook.py
+enum Cue {Intro, PullAgain, Stay, Answer, Cans, Thief, NeedPole, Again, Dented, Lady, Warning, CountDinner, Clock, CountGuest, CallGuest, Letter, Bread, Reply, Swallow, Sheets, Flag, Invitation, Woof, Whisper, Listen, Sign, Dictate, Protocol, AgainDictate, Confession, Basket, Horse, Legs, Lung, Work, Apple, Signal, CueCount};
+static constexpr int bagBase=231;
+static constexpr int pageCount=268;
+inline static constexpr int ranges[][2]={{146,1},{147,1},{148,1},{149,1},{150,2},{152,3},{155,1},{156,1},{157,1},{158,1},{159,2},{161,4},{165,2},{167,1},{168,1},{169,1},{170,1},{171,6},{177,2},{179,6},{185,2},{187,3},{190,5},{195,1},{196,1},{197,1},{198,2},{200,1},{201,1},{202,20},{222,2},{224,1},{225,1},{226,2},{228,1},{229,1},{230,1}};
+inline static constexpr float seconds[]={3.07f,2.10f,2.10f,2.10f,4.45f,4.20f,4.04f,4.37f,2.10f,4.04f,2.10f,4.20f,2.10f,4.20f,2.58f,4.45f,4.20f,4.12f,4.37f,4.12f,3.07f,3.31f,3.88f,2.75f,4.12f,4.53f,4.04f,4.20f,4.45f,4.53f,2.34f,4.28f,4.37f,3.88f,4.53f,4.20f,4.37f,4.45f,3.96f,4.45f,2.10f,3.96f,4.45f,3.80f,4.53f,4.53f,4.28f,4.28f,4.37f,2.10f,3.55f,2.18f,4.20f,2.10f,2.18f,3.15f,4.20f,4.12f,4.20f,4.45f,4.53f,4.28f,4.45f,4.53f,4.12f,4.53f,4.04f,4.04f,4.28f,4.04f,4.28f,4.28f,4.37f,4.28f,4.53f,4.20f,4.28f,2.10f,2.99f,2.50f,4.45f,2.10f,2.10f,2.10f,2.10f};

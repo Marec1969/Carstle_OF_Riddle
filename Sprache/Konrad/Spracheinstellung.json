@@ -1,0 +1,20 @@
+{
+  "rolle": "Konrad",
+  "name": "Freiherr Konrad",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a54b8ac8191a206920c91bc2ec8",
+  "grundstimme": "Mann Mitte vierzig, kultivierter, voller Bassbariton, vornehme präzise deutsche Hochlautung, väterlich, ein wenig pedantisch und leicht aus der Ruhe zu bringen.",
+  "regie_neuer_satz": "Kultivierter Bassbariton, pedantisch, ernsthafte Verwunderung. Die Pointe entsteht durch Ernsthaftigkeit. Nah, trocken, ohne Hintergrund. Exakter Wortlaut, natürliche Wortübergänge.",
+  "hoerprobe": "Wer speist denn hier ohne Stuhl?",
+  "aufnahme": {
+    "regie": "Verblüffte echte Frage beim Nachzählen. Leicht entrüstet auf ohne Stuhl, ernst bleiben. Natürlicher deutscher Dialog in einem Zug, nah und trocken im Studio aufgenommen. Nur der genaue Wortlaut.",
+    "text": "Wer speist denn hier ohne Stuhl?",
+    "start_s": 0.32,
+    "ende_s": 2.42,
+    "dauer_s": 3.1
+  },
+  "schnitt_nur_muster": "Vorlauf um 0,07 s gekürzt. Kurze Randblenden und Pegelabgleich.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Die Pointe entsteht durch Ernsthaftigkeit."
+}

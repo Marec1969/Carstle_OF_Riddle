@@ -1,0 +1,52 @@
+﻿1920767 triangles, 3356151 vertices, 734 cells
+Full Quest APK world, textures, shaders and source stamp verified. 68d0ae908774
+game.cpp
+   Bibliothek "questpreview.lib" und Objekt "questpreview.exp" werden erstellt.
+route_test.cpp
+Loaded 1624941 surfaces.
+Free pickup and sweep from both ends and middle passed.
+Tree, stones, ground, blocked locomotion and retreat passed.
+Three-way switching passed in all five phases.
+All three characters resumed partial pulls and opened the bridge.
+96 inventory, handoff and low-to-high hooking trials passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+Picker, bridge, Emma, shared lift, automatic drop and retreat passed.
+checkpoint_test.cpp
+Eleven presets, button gestures, rollback and mid-pull restore passed.
+Door, key, winches, half travel, checkpoint, obstruction and passage passed.
+Bakery door, oven, worktable, checkpoint and return passed.
+Armoury door, armour collision, checkpoint and passage to R5 passed.
+Forge: nine unobstructed courtyard crossings, anvil, tower door and restore passed.
+Stable, trough collision, aisle between bales and return passed.
+Dressing room, passage in both directions and upper floor restore passed.
+Bedroom floor, bed collision, bedside route and checkpoint passed.
+Both courtyard winches block movement at the handle.
+T1 and T3 four room doors, landing access and restore passed.
+T2 passage, three offset crossings, shaft perimeter, upward view and restore passed.
+Continuous two-storey climb, descent and end barriers passed.
+Library and pantry direct stair access passed.
+Both stairs down and up, 3 offset crossings each, checkpoint and return passed.
+Library to hearth via T3 in both directions passed.
+Alchemy hearth, bench, both shelves, R7-2, T1 and checkpoint passed.
+Treasury, crown case, both chests, alchemy passage, T1 and restore passed.
+Chapel, altar, pulpit, pews, organ bench, T3, knights hall and restore passed.
+Knights hall, both aisles, table, chairs, hearth, T3 and checkpoint passed.
+Ballroom, hearth bounds, T1 ascent, descent and checkpoint passed.
+Guest bed, linen, R7-1, T1 and floor return passed.
+Regalia, plinth, both cabinets, aisle and checkpoint passed.
+Study desk, chair, sideboard, hearth passage and restore passed.
+Hearth, rug, T3 doorway and restore passed.
+Library shelves, reading passage, T3 door and upper landing restore passed.
+Reading room, table collision, aisle and checkpoint passed.
+Kitchen entry, drawers, checkpoint and pantry passage passed.
+T2: both galleries in both directions, doors, railing, restore, level and clearance passed.
+Standuhr: opening, winding before/after 12, strikes 1..12 and mid-chime restore passed.
+Tick onset frames: [ 18  68 118 168]
+Bell onsets: [36, 99, 162, 224, 287, 349, 412, 474, 537, 599, 662, 724] peak 9249.0
+Cellar: locked hatch, descent, security doors, cell bars, T4, lab, console, checkpoint and return passed.

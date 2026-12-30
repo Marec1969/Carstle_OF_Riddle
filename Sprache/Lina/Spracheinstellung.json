@@ -1,0 +1,20 @@
+{
+  "rolle": "Lina",
+  "name": "Lina",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a49b29481919f4b4ec37e7c6963",
+  "grundstimme": "Junge Frau, 19, weicher dunklerer Alt, warm und leise, lebendig, empfindsam, leicht luftige Ansätze, muttersprachliches neutrales Deutsch aus Deutschland, sehr persönlich.",
+  "regie_neuer_satz": "Weich und persönlich, etwas erschöpft und trotzdem gut verständlich. Leise Wörter und Satzenden vollständig erhalten. Nah, trocken, ohne Hintergrund. Exakter Wortlaut, natürliche Wortübergänge.",
+  "hoerprobe": "Ich kann ihn nicht mehr lange im Kreis fliegen lassen.",
+  "aufnahme": {
+    "regie": "Du vertraust dich deiner Freundin an. Leise und angestrengt, die Kraft lässt nach, leichte Betonung auf nicht mehr lange. Natürlicher deutscher Dialog in einem Zug, nah und trocken im Studio aufgenommen. Nur der genaue Wortlaut.",
+    "text": "Ich kann ihn nicht mehr lange im Kreis fliegen lassen.",
+    "start_s": 0.32,
+    "ende_s": 3.17,
+    "dauer_s": 3.9
+  },
+  "schnitt_nur_muster": "Vorlauf um 0,07 s gekürzt. Kurze Randblenden und Pegelabgleich.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Leise Wörter und Satzenden vollständig erhalten."
+}

@@ -1,0 +1,20 @@
+{
+  "rolle": "Theobald",
+  "name": "Sir Theobald",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a641dbc81919095203e16f5fbcc",
+  "grundstimme": "Fiktiver alter Ritter und Schlossgeist, männlich, weich schwingende hohle, leicht hauchige und verschlafene sonore Stimme, altmodisches vornehmes Hochdeutsch, leise wehleidig mit komischem Unterton.",
+  "regie_neuer_satz": "Sehr hohe, federleichte Kopfstimme. Jung, liebenswert, leicht gekränkt und verspielt. Die Grundstimme ist älter. Die hohe Spielweise schon bei der Aufnahme anfordern. Kurzen Nachhall erst danach hinzufügen. Nah, trocken, ohne Hintergrund. Exakter Wortlaut, natürliche Wortübergänge.",
+  "hoerprobe": "Ich kann ja nicht einmal meinen eigenen Schatten erschrecken.",
+  "aufnahme": {
+    "regie": "Ein wenig gekränkt gestehst du einem Freund ganz leise deinen peinlichsten Misserfolg. Leichter Auftakt, auf eigenen Schatten hebt sich die Stimme ungläubig, dann das Ende mit einem kleinen Seufzer. Fließendes Deutsch. Spiele das mit heller, sehr hoher, federleichter Kopfstimme, kindlich verspielt, fast kichernd und putzig. Studioaufnahme nah und trocken.",
+    "text": "Ich kann ja nicht einmal meinen eigenen Schatten erschrecken.",
+    "start_s": 0.32,
+    "ende_s": 3.82,
+    "dauer_s": 4.4
+  },
+  "schnitt_nur_muster": "Hochpass 95 Hz, Zeitdehnung 106/100, kurzer heller Hall und bewegtes Echo. Für die Probe nach dem Effekt 0,12 bis 4,35 s verwendet.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Die Grundstimme ist älter. Die hohe Spielweise schon bei der Aufnahme anfordern. Kurzen Nachhall erst danach hinzufügen."
+}

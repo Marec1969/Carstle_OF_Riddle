@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1260 891" font-family="Segoe UI, sans-serif"><title>Computerkontrollraum · Keller unter R8</title>
+<rect x="0" y="0" width="1260" height="891" rx="0" fill="#f6fbfe" stroke="none" stroke-width="1.6"/>
+<text x="48" y="46" fill="#006c83" font-size="15" text-anchor="start" font-weight="700">BURG FALKENSTEIN    /    UG     •     UNTER R8   –   SCHMIEDE</text>
+<text x="46" y="102" fill="#304650" font-size="42" text-anchor="start" font-weight="600">Computerkontrollraum</text>
+<text x="1210" y="94" fill="#304650" font-size="18" text-anchor="end" font-weight="400">Einzelplan    /    1 : 25 auf A3</text>
+<path d="M48 128H1210 M756 161V795 M48 829H1210" fill="none" stroke="#b3c5c6" stroke-width="1"/>
+<g transform="translate(154.0 163.0) scale(1.2)">
+<rect x="-18" y="-18" width="436" height="556" rx="0" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="0" y="0" width="400" height="520" rx="0" fill="#e8f4fa" stroke="#304650" stroke-width="1.6"/>
+<rect x="155" y="501" width="90" height="38" rx="0" fill="#e8f4fa" stroke="none" stroke-width="1.6"/>
+<rect x="132" y="69" width="9" height="382" rx="4" fill="#f9ffff" stroke="#a1dfed" stroke-width="2"/>
+<rect x="258" y="69" width="9" height="382" rx="4" fill="#f9ffff" stroke="#a1dfed" stroke-width="2"/>
+<text x="200" y="490" fill="#006c83" font-size="14" text-anchor="middle" font-weight="400">OP</text>
+<rect x="47" y="6" width="73" height="23" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="50" y="19" width="67" height="7" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="125" y="6" width="73" height="23" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="128" y="19" width="67" height="7" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="203" y="6" width="73" height="23" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="206" y="19" width="67" height="7" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="281" y="6" width="73" height="23" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="284" y="19" width="67" height="7" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="6" y="49" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="21" y="52" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="6" y="127" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="21" y="130" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="6" y="205" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="21" y="208" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="6" y="312" width="60" height="70" rx="4" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="12" y="318" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="322" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="330" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="334" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="342" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="346" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="354" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="358" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="366" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="370" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="6" y="388" width="60" height="70" rx="4" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="12" y="394" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="398" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="406" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="410" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="418" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="422" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="430" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="434" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="12" y="442" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="18" cy="446" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="369" y="49" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="372" y="52" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="369" y="127" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="372" y="130" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="369" y="205" width="25" height="73" rx="3" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="372" y="208" width="7" height="67" rx="1" fill="#49cee0" stroke="#304650" stroke-width="1.6"/>
+<rect x="334" y="312" width="60" height="70" rx="4" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="340" y="318" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="322" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="330" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="334" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="342" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="346" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="354" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="358" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="366" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="370" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="334" y="388" width="60" height="70" rx="4" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="340" y="394" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="398" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="406" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="410" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="418" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="422" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="430" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="434" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="442" width="48" height="9" rx="0" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="346" cy="446" r="2" fill="#49cee0" stroke="none" stroke-width="1.5"/>
+<rect x="90" y="148" width="220" height="72" rx="14" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="102" y="158" width="58" height="27" rx="4" fill="#27879e" stroke="#304650" stroke-width="1.6"/>
+<path d="M109 171h42" fill="none" stroke="#49cee0" stroke-width="3"/>
+<rect x="171" y="158" width="58" height="27" rx="4" fill="#27879e" stroke="#304650" stroke-width="1.6"/>
+<path d="M178 171h42" fill="none" stroke="#49cee0" stroke-width="3"/>
+<rect x="240" y="158" width="58" height="27" rx="4" fill="#27879e" stroke="#304650" stroke-width="1.6"/>
+<path d="M247 171h42" fill="none" stroke="#49cee0" stroke-width="3"/>
+<rect x="164" y="191" width="72" height="19" rx="3" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<rect x="156" y="247" width="88" height="92" rx="20" fill="#304650" stroke="#304650" stroke-width="1.6"/>
+<rect x="164" y="250" width="72" height="16" rx="6" fill="#8399a4" stroke="#304650" stroke-width="1.6"/>
+<circle cx="200" cy="280" r="29" fill="#97c19e" stroke="#304650" stroke-width="1.5"/>
+<circle cx="188" cy="296" r="6" fill="#304650" stroke="#304650" stroke-width="1.5"/>
+<circle cx="212" cy="296" r="6" fill="#304650" stroke="#304650" stroke-width="1.5"/>
+<circle cx="200" cy="52" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="200" y="57" fill="white" font-size="14" text-anchor="middle" font-weight="700">1</text>
+<circle cx="87" cy="343" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="87" y="348" fill="white" font-size="14" text-anchor="middle" font-weight="700">2</text>
+<circle cx="200" cy="126" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="200" y="131" fill="white" font-size="14" text-anchor="middle" font-weight="700">3</text>
+<circle cx="263" cy="282" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="263" y="287" fill="white" font-size="14" text-anchor="middle" font-weight="700">4</text>
+<circle cx="239" cy="443" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="239" y="448" fill="white" font-size="14" text-anchor="middle" font-weight="700">5</text>
+</g>
+<text x="796" y="176" fill="#006c83" font-size="15" text-anchor="start" font-weight="700">AUSSTATTUNG UND ZUGÄNGE</text>
+<circle cx="809" cy="213" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="809" y="218" fill="white" font-size="14" text-anchor="middle" font-weight="700">1</text>
+<text x="836" y="219" fill="#304650" font-size="19" text-anchor="start" font-weight="650">Monitorwände</text>
+<text x="836" y="241" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Hochauflösende, schmal gerahmte Displays</text>
+<text x="836" y="263" fill="#304650" font-size="16" text-anchor="start" font-weight="400">bilden an drei Wänden zusammenhängende</text>
+<text x="836" y="285" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Bildflächen.</text>
+<circle cx="809" cy="322" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="809" y="327" fill="white" font-size="14" text-anchor="middle" font-weight="700">2</text>
+<text x="836" y="328" fill="#304650" font-size="19" text-anchor="start" font-weight="650">Computer</text>
+<text x="836" y="350" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Bündig eingebaute Rechner mit verdeckter</text>
+<text x="836" y="372" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Verkabelung sitzen entlang der Seitenwände.</text>
+<circle cx="809" cy="409" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="809" y="414" fill="white" font-size="14" text-anchor="middle" font-weight="700">3</text>
+<text x="836" y="415" fill="#304650" font-size="19" text-anchor="start" font-weight="650">Bedienkonsole</text>
+<text x="836" y="437" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Die zentrale Konsole ist auf die vordere</text>
+<text x="836" y="459" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Monitorwand ausgerichtet.</text>
+<circle cx="809" cy="496" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="809" y="501" fill="white" font-size="14" text-anchor="middle" font-weight="700">4</text>
+<text x="836" y="502" fill="#304650" font-size="19" text-anchor="start" font-weight="650">Außerirdischer</text>
+<text x="836" y="524" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Der Außerirdische sitzt vor der Konsole und</text>
+<text x="836" y="546" fill="#304650" font-size="16" text-anchor="start" font-weight="400">blickt zum Eingang.</text>
+<circle cx="809" cy="583" r="13" fill="#006c83" stroke="white" stroke-width="1.5"/>
+<text x="809" y="588" fill="white" font-size="14" text-anchor="middle" font-weight="700">5</text>
+<text x="836" y="589" fill="#304650" font-size="19" text-anchor="start" font-weight="650">Künstliches Licht</text>
+<text x="836" y="611" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Indirekte LED-Linien und blendfreie</text>
+<text x="836" y="633" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Deckenfelder beleuchten die glatten Paneele</text>
+<text x="836" y="655" fill="#304650" font-size="16" text-anchor="start" font-weight="400">und den makellos sauberen, fugenlosen Boden.</text>
+<text x="48" y="865" fill="#304650" font-size="16" text-anchor="start" font-weight="400">Lichte Maße   4,00 × 5,20 m     /     20,8 m²     •     Möblierung schematisch</text>
+<text x="1210" y="865" fill="#006c83" font-size="14" text-anchor="end" font-weight="650">QUEST 2    /    UG</text>
+</svg>

@@ -1,0 +1,2491 @@
+{
+  "R1": {
+    "name": "Torzimmer",
+    "floor": 0,
+    "wing": 0,
+    "left": 5.4,
+    "width": 3.5,
+    "depth": 4.0,
+    "outer": [
+      1.75
+    ],
+    "court": [],
+    "door": 2.25,
+    "hinge": "links",
+    "passages": [
+      "T1",
+      null
+    ],
+    "use": "Wohnraum des Torhüters",
+    "furniture": [
+      {
+        "name": "Regal",
+        "x": 3.3,
+        "y": 1.98,
+        "w": 0.32,
+        "d": 1.1
+      },
+      {
+        "name": "Tisch",
+        "x": 1.68,
+        "y": 1.44,
+        "w": 0.94,
+        "d": 0.68
+      },
+      {
+        "name": "Sessel",
+        "x": 0.85,
+        "y": 1.32,
+        "w": 0.64,
+        "d": 0.61
+      },
+      {
+        "name": "Stuhl",
+        "x": 2.44,
+        "y": 1.44,
+        "w": 0.46,
+        "d": 0.46
+      },
+      {
+        "name": "Arbeitsplatte",
+        "x": 0.84,
+        "y": 0.32,
+        "w": 1.48,
+        "d": 0.54
+      }
+    ],
+    "items": [
+      {
+        "name": "Schlüssel für R2",
+        "container": "Dose im Regal",
+        "x": 3.3,
+        "y": 1.98
+      }
+    ],
+    "doses": [
+      1.62,
+      1.98,
+      2.34
+    ],
+    "description": {
+      "Einrichtung": "Das Torzimmer ist die spartanisch eingerichtete Stube des Torhüters. Möbel und Gebrauchsgegenstände passen zum mittelalterlichen Stil der Burg. An der Wand hängt ein kleines Holzregal mit einigen kleinen Dosen mit Deckeln. Links vom Tisch steht ein Stuhl. Rechts sitzt der Torwärter mit einem Apfelstück im abgewetzten Sessel. Seine Mütze liegt auf der Lehne. Auf einer kleinen hölzernen Arbeitsplatte kann der Torhüter Brot schneiden und einfache Speisen zubereiten.",
+      "Schlüsselsuche": "Emma kann das Torzimmer vom Innenhof aus betreten. Sie öffnet die Dosen und schaut hinein. In einer der Dosen liegt der Schlüssel zum Zugbrückenraum (R2). Von außen ist das Versteck nicht zu erkennen. Mit dem Schlüssel kann Emma die Tür zum Zugbrückenraum aufschließen.",
+      "Aktueller Entwurf": "Der Plan zeigt drei Dosen und den Schlüssel in der mittleren Dose. Die Anzahl, das genaue Versteck und die Möbelpositionen sind vorläufig. Die Fundortmarkierung F1 erscheint nur im Plan.",
+      "Materialien": "Ein rot gestreifter Tischläufer, dunkle Holzrahmen und gebänderte Dosen heben sich vom Mauerwerk ab.",
+      "Alltag und Licht": "Auf dem Tisch stehen ein Kerzenhalter und ein Tonbecher. Auf der Arbeitsplatte stehen eine zweite Kerze und ein Brotlaib."
+    },
+    "lights": [
+      {
+        "x": 1.36,
+        "y": 1.26,
+        "base": 0.76,
+        "mount": "Tisch"
+      },
+      {
+        "x": 0.29,
+        "y": 0.32,
+        "base": 0.93,
+        "mount": "Arbeitsplatte"
+      }
+    ],
+    "floorFinish": "Eichendielen"
+  },
+  "R2": {
+    "name": "Zugbrückenraum",
+    "floor": 0,
+    "wing": 0,
+    "left": -1.9,
+    "width": 3.5,
+    "depth": 4.0,
+    "outer": [
+      1.75
+    ],
+    "court": [],
+    "door": 1.25,
+    "hinge": "rechts",
+    "passages": [
+      null,
+      "T2"
+    ],
+    "shaft": {
+      "radius": 2.2,
+      "entryZ": 6.95,
+      "width": 0.9,
+      "height": 2.1,
+      "deck": 12.6,
+      "hatch": 1.5,
+      "walkway": {
+        "x": -6.6,
+        "z": 9.21,
+        "width": 0.9,
+        "height": 2.1
+      }
+    },
+    "use": "Antriebe für Fallgatter und Zugbrücke",
+    "furniture": [
+      {
+        "name": "Gatterwinde",
+        "x": 0.61,
+        "y": 1.28,
+        "w": 0.92,
+        "d": 1.76
+      },
+      {
+        "name": "Brückenwinde",
+        "x": 2.48,
+        "y": 1.36,
+        "w": 1.82,
+        "d": 0.92,
+        "brake": {
+          "offsetX": 0.73,
+          "offsetZ": 0.332,
+          "height": 1.36,
+          "pivotHeight": 1.175,
+          "width": 0.116,
+          "sizeY": 0.24
+        }
+      }
+    ],
+    "items": [],
+    "description": {
+      "Turm T2": "Rechts vor der Brückenwinde führt ein offener Durchgang zum Turmfuß. Die lichte Breite beträgt 0,90 m, die Höhe 2,10 m. Über dem freien Schacht liegt auf +12,60 m eine kleine Dachkammer mit offener Bodenluke. Der Blick nach oben bleibt frei. Zwei schmale Stege verlaufen seitlich der offenen Turmmitte.",
+      "Ausstattung": "Zwei schwere Holzböcke tragen die Winden. An jeder sitzen ineinandergreifende Zahnräder, eine Handkurbel und ein Hebel für die Sperrklinke. Auf den Trommeln liegen mehrere Windungen Seil. Ketten laufen über Rollen zum Fallgatter. Die Brückenwinde steht quer zum Fenster. Ihre Kurbel zeigt zur Raummitte. Der kurze Bremshebel sitzt direkt am Zahnrad und ist durch das offene Fenster sichtbar. Die Brückenseile laufen über zwei Deckenrollen durch die Außenwand zu den Umlenkrollen über der Zugbrücke.",
+      "Bedienung": "Vom Eingang aus bedient die linke Winde das Fallgatter und die rechte die Zugbrücke. Jede lässt sich unabhängig in beide Richtungen kurbeln. Beim Anhalten hält die Sperre die erreichte Stellung.",
+      "Spielverlauf": "Emma schließt mit dem Schlüssel aus dem Torzimmer auf und kurbelt das Fallgatter hoch. Die Zugbrücke bleibt dabei unten, damit Finn und Oskar nachkommen können.",
+      "Materialien": "Die hölzernen Windengestelle tragen eiserne Zahnräder mit helleren Nieten und farblich abgesetzten Naben.",
+      "Alltag und Licht": "Zwei geschmiedete Wandleuchter flankieren das Fenster. Am Sockel der Winde liegt ein aufgeschossenes Seil."
+    },
+    "lights": [
+      {
+        "x": 1.16,
+        "y": 0.27,
+        "base": 1.46,
+        "mount": "Wand"
+      },
+      {
+        "x": 2.34,
+        "y": 0.27,
+        "base": 1.46,
+        "mount": "Wand"
+      }
+    ],
+    "floorFinish": "Basaltplatten"
+  },
+  "R3": {
+    "name": "Burgküche",
+    "floor": 0,
+    "wing": 3,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [],
+    "door": 2.25,
+    "hinge": "links",
+    "passages": [
+      null,
+      "R4"
+    ],
+    "use": "Zubereitung der Mahlzeiten",
+    "furniture": [
+      {
+        "name": "Kamin mit Kessel",
+        "x": 2.6,
+        "y": 0.47,
+        "w": 1.98,
+        "d": 0.94
+      },
+      {
+        "name": "Arbeitstisch",
+        "x": 3.04,
+        "y": 1.89,
+        "w": 1.96,
+        "d": 0.79
+      },
+      {
+        "name": "Vorratsregal",
+        "x": 0.29,
+        "y": 2.45,
+        "w": 0.42,
+        "d": 1.39
+      },
+      {
+        "name": "Fleischregal",
+        "x": 0.29,
+        "y": 0.94,
+        "w": 0.42,
+        "d": 1.34
+      },
+      {
+        "name": "Gemüseregal",
+        "x": 4.91,
+        "y": 0.73,
+        "w": 0.42,
+        "d": 1.14
+      }
+    ],
+    "items": [
+      {
+        "name": "Mehl, Zucker, Honig",
+        "x": 0.29,
+        "y": 2.83,
+        "container": "Vorratsregal"
+      },
+      {
+        "name": "Wurst und Schinken",
+        "x": 0.29,
+        "y": 1.28,
+        "container": "Fleischregal"
+      },
+      {
+        "name": "Gemüse",
+        "x": 4.91,
+        "y": 1.04,
+        "container": "Gemüseregal"
+      },
+      {
+        "name": "Messer und Gabeln",
+        "x": 2.56,
+        "y": 2.14,
+        "container": "Schublade links"
+      },
+      {
+        "name": "Schöpfkellen und Küchenwerkzeug",
+        "x": 3.52,
+        "y": 2.14,
+        "container": "Schublade rechts"
+      }
+    ],
+    "description": {
+      "Feuerstelle": "Zwischen den beiden Außenfenstern brennt ein großes offenes Feuer in einem gemauerten Kamin. Über den Holzscheiten hängt ein großer eiserner Kessel an einer Kette. Der Kamin hat keinen Schornstein.",
+      "Vorräte": "Links vom Eingang stehen Mehl, Zucker und Honig im ersten Regal. Im zweiten hängen Würste und ein Schinken. Im Regal auf der anderen Seite der Küche liegt Gemüse. Der Durchgang zur Speisekammer bleibt frei.",
+      "Arbeitstisch": "Auf dem großen Holztisch werden die Speisen vorbereitet. Die beiden Schubladen öffnen sich zur Hofseite. Links liegen Messer und Gabeln, rechts Schöpfkellen und weitere Küchenwerkzeuge.",
+      "Materialien": "Eine Holzschale mit Gemüse steht auf einem gestreiften Tuch auf dem Arbeitstisch.",
+      "Alltag und Licht": "Ein Kerzenhalter und ein Tonkrug stehen am Rand des Arbeitstisches. Auf dem Holz liegen einzelne Krümel."
+    },
+    "lights": [
+      {
+        "x": 3.8,
+        "y": 1.76,
+        "base": 0.922,
+        "mount": "Tisch"
+      }
+    ],
+    "floorFinish": "Terrakottafliesen"
+  },
+  "R4": {
+    "name": "Speisekammer",
+    "floor": 0,
+    "wing": 3,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R3",
+      "T3"
+    ],
+    "use": "Vorräte der Burgküche",
+    "furniture": [
+      {
+        "name": "Deckenhaken",
+        "x": 2.6,
+        "y": 0.91,
+        "w": 3.54,
+        "d": 0.36,
+        "hooks": [
+          1.05,
+          1.58,
+          2.1,
+          3.1,
+          3.62,
+          4.15
+        ]
+      },
+      {
+        "name": "Kornregal",
+        "x": 2.6,
+        "y": 0.25,
+        "w": 2.2,
+        "d": 0.43
+      },
+      {
+        "name": "Maisregal",
+        "x": 4.88,
+        "y": 0.71,
+        "w": 0.46,
+        "d": 1.04
+      },
+      {
+        "name": "Hülsenfruchtregal",
+        "x": 2.6,
+        "y": 3.34,
+        "w": 2.2,
+        "d": 0.43
+      },
+      {
+        "name": "Maisregal II",
+        "x": 4.88,
+        "y": 2.89,
+        "w": 0.46,
+        "d": 1.04
+      }
+    ],
+    "items": [
+      {
+        "name": "Schinken und Eisbein",
+        "x": 1.31,
+        "y": 0.91,
+        "container": "Deckenhaken"
+      },
+      {
+        "name": "Dauerwürste und Wurstketten",
+        "x": 3.88,
+        "y": 0.91,
+        "container": "Deckenhaken"
+      },
+      {
+        "name": "Korn",
+        "x": 1.92,
+        "y": 0.25,
+        "container": "Kornregal"
+      },
+      {
+        "name": "Maiskolben",
+        "x": 4.88,
+        "y": 0.41,
+        "container": "Maisregal"
+      },
+      {
+        "name": "Erbsen, Bohnen und Linsen",
+        "x": 3.26,
+        "y": 3.34,
+        "container": "Hülsenfruchtregal"
+      }
+    ],
+    "description": {
+      "Zugang": "Von der Burgküche führt ein seitlicher Durchgang in die Speisekammer. Zum Hof hat sie zwei Fenster und keine Tür. Die Raummitte bleibt als Gang frei.",
+      "Deckenhaken": "An einem Eichenbalken vor der Außenwand sitzen sechs geschmiedete Haken. Daran hängen ein Schinken, ein Eisbein, Wurstketten, einzelne Dauerwürste und eine gebogene Ringwurst.",
+      "Regale": "Zwischen den Außenfenstern lagert Korn in Säcken. Beidseits des Turmzugangs zu T3 liegen getrocknete Maiskolben in Holzkisten. Im Regal zwischen den Hoffenstern stehen Kästen mit getrockneten Erbsen, Bohnen und Linsen.",
+      "Materialien": "Die Getreidesäcke sind aus hellem Leinen. Unterschiedlich gefüllte Fächer gliedern die dunklen Holzregale.",
+      "Alltag und Licht": "Ein eiserner Wandhalter trägt eine Kerze. Vor dem Kornregal liegen verstreute Körner."
+    },
+    "lights": [
+      {
+        "x": 0.61,
+        "y": 0.27,
+        "base": 1.49,
+        "mount": "Wand"
+      }
+    ],
+    "floorFinish": "Kalksteinplatten"
+  },
+  "R5": {
+    "name": "Bäckerei",
+    "floor": 0,
+    "wing": 2,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [],
+    "door": 2.25,
+    "hinge": "links",
+    "passages": [
+      "T3",
+      "R6"
+    ],
+    "use": "Teig und Brot",
+    "furniture": [
+      {
+        "name": "Steinbackofen",
+        "x": 2.55,
+        "y": 0.65,
+        "w": 2.24,
+        "d": 1.22
+      },
+      {
+        "name": "Knettisch",
+        "x": 3.76,
+        "y": 2.71,
+        "w": 1.54,
+        "d": 0.8
+      },
+      {
+        "name": "Zutatenregal",
+        "x": 0.26,
+        "y": 0.69,
+        "w": 0.45,
+        "d": 1.16
+      },
+      {
+        "name": "Gebäckregal",
+        "x": 0.25,
+        "y": 2.92,
+        "w": 0.43,
+        "d": 1.02
+      },
+      {
+        "name": "Ablagen",
+        "x": 4.94,
+        "y": 0.72,
+        "w": 0.44,
+        "d": 1.12
+      }
+    ],
+    "items": [
+      {
+        "name": "Zwei Brotschaufeln",
+        "x": 1.72,
+        "y": 0.97,
+        "container": "Steinbackofen"
+      },
+      {
+        "name": "Mehl und Brotteig",
+        "x": 4.16,
+        "y": 2.71,
+        "container": "Knettisch"
+      },
+      {
+        "name": "Mehl, Salz und Sauerteig",
+        "x": 0.26,
+        "y": 0.34,
+        "container": "Zutatenregal"
+      },
+      {
+        "name": "Brötchen, Zimtschnecken, Brot",
+        "x": 0.25,
+        "y": 3.21,
+        "container": "Gebäckregal"
+      },
+      {
+        "name": "Backbretter",
+        "x": 4.94,
+        "y": 0.39,
+        "container": "Ablagen"
+      }
+    ],
+    "description": {
+      "Backofen": "Zwischen den Außenfenstern steht ein großer gemauerter Steinofen. In der gewölbten Backkammer backen Brotlaibe und Brötchen. Links am Ofen hängen zwei langstielige Brotschaufeln zum Einschießen und Herausholen der Backwaren.",
+      "Teigbereitung": "Rechts vom Hofeingang steht ein großer hölzerner Knettisch. Auf der bemehlten Fläche lässt sich Teig kneten und zu Laiben formen. Gegenüber dem Zutatenregal liegen Holzbretter auf mehreren Ablagen.",
+      "Zutaten und Gebäck": "Im Zutatenregal stehen Mehl, Salz und Sauerteig. Das kleinere Regal links vom Eingang ist für fertige Brötchen, Zimtschnecken und Brote bestimmt.",
+      "Materialien": "Helles Holz auf dem Knettisch und die Mehlspuren heben sich von den dunkleren Regalen und den Ziegeln am Ofen ab.",
+      "Alltag und Licht": "Zwei Kerzenhalter sitzen am Mauerwerk über dem Ofenbogen. Mehlstaub und Spuren vom Kneten bedecken Teile der Arbeitsfläche."
+    },
+    "lights": [
+      {
+        "x": 2.01,
+        "y": 1.31,
+        "base": 1.948,
+        "mount": "Ofen"
+      },
+      {
+        "x": 3.12,
+        "y": 1.31,
+        "base": 1.948,
+        "mount": "Ofen"
+      }
+    ],
+    "floorFinish": "Ziegel im Läuferverband"
+  },
+  "R6": {
+    "name": "Waffenkammer",
+    "floor": 0,
+    "wing": 2,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [],
+    "door": 2.95,
+    "hinge": "rechts",
+    "passages": [
+      "R5",
+      null
+    ],
+    "use": "Rüstungen und Waffen",
+    "furniture": [
+      {
+        "name": "Rüstungsständer",
+        "x": 1.71,
+        "y": 0.53,
+        "w": 0.8,
+        "d": 0.68
+      },
+      {
+        "name": "Rüstungsständer",
+        "x": 2.6,
+        "y": 0.53,
+        "w": 0.8,
+        "d": 0.68
+      },
+      {
+        "name": "Rüstungsständer",
+        "x": 3.49,
+        "y": 0.53,
+        "w": 0.8,
+        "d": 0.68
+      },
+      {
+        "name": "2 Kurzschwertständer",
+        "x": 0.31,
+        "y": 2.88,
+        "w": 0.48,
+        "d": 1.12,
+        "racks": 2,
+        "slots": 2,
+        "kind": "Kurzschwerter"
+      },
+      {
+        "name": "2 Langschwertständer",
+        "x": 0.31,
+        "y": 0.72,
+        "w": 0.48,
+        "d": 1.12,
+        "racks": 2,
+        "slots": 2,
+        "kind": "Langschwerter"
+      },
+      {
+        "name": "2 Axtständer",
+        "x": 4.89,
+        "y": 0.72,
+        "w": 0.48,
+        "d": 1.12,
+        "racks": 2,
+        "slots": 2,
+        "kind": "Äxte"
+      },
+      {
+        "name": "2 Dolchständer",
+        "x": 4.89,
+        "y": 2.88,
+        "w": 0.48,
+        "d": 1.12,
+        "racks": 2,
+        "slots": 3,
+        "kind": "Dolche"
+      }
+    ],
+    "items": [
+      {
+        "name": "Drei Plattenrüstungen",
+        "x": 2.6,
+        "y": 0.31,
+        "container": "Rüstungsständer"
+      },
+      {
+        "name": "4 Kurzschwerter",
+        "x": 0.31,
+        "y": 3.19,
+        "container": "Waffenständer"
+      },
+      {
+        "name": "4 Langschwerter",
+        "x": 0.31,
+        "y": 1.03,
+        "container": "Waffenständer"
+      },
+      {
+        "name": "4 Äxte",
+        "x": 4.89,
+        "y": 1.03,
+        "container": "Waffenständer"
+      },
+      {
+        "name": "6 Dolche",
+        "x": 4.89,
+        "y": 3.19,
+        "container": "Waffenständer"
+      }
+    ],
+    "description": {
+      "Rüstungen": "An der Außenwand stehen drei vollständige Plattenrüstungen auf einzelnen Eichenständern. Unterschiedliche Helme, Schulterplatten und Beschläge unterscheiden die drei Garnituren.",
+      "Waffenständer": "Vom Hof aus gesehen stehen links vorne die Kurzschwerter und hinten die Langschwerter. Rechts vorne liegen die Dolche in ihren Haltern, hinten stehen die Äxte. Für jede Waffenart gibt es zwei getrennte Holzständer.",
+      "Zugang": "Die Waffenkammer öffnet sich zum Innenhof. Der seitliche Durchgang zur Bäckerei bleibt frei.",
+      "Materialien": "Rote Stoffauflagen auf den Sockeln und dunkle Holzständer bilden einen Kontrast zu den stählernen Rüstungen und Klingen.",
+      "Alltag und Licht": "Zwei Kerzen in Wandhaltern beleuchten die Rüstungen. Am Fuß eines Schwertständers steht ein kleines Ölfläschchen."
+    },
+    "lights": [
+      {
+        "x": 2.15,
+        "y": 0.26,
+        "base": 1.54,
+        "mount": "Wand"
+      },
+      {
+        "x": 3.05,
+        "y": 0.26,
+        "base": 1.54,
+        "mount": "Wand"
+      }
+    ],
+    "floorFinish": "Schieferplatten"
+  },
+  "R7": {
+    "name": "Stall",
+    "floor": 0,
+    "wing": 1,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [],
+    "door": null,
+    "hinge": null,
+    "passages": [
+      null,
+      "R8"
+    ],
+    "use": "Pferde, Futter und Wasser",
+    "furniture": [
+      {
+        "name": "Holzverschlag",
+        "x": 1.25,
+        "y": 1.31,
+        "w": 2.38,
+        "d": 2.48
+      },
+      {
+        "name": "Dreigeteilter Trog",
+        "x": 1.25,
+        "y": 2.86,
+        "w": 2.14,
+        "d": 0.49
+      },
+      {
+        "name": "Heuballen",
+        "x": 4.56,
+        "y": 0.68,
+        "w": 1.13,
+        "d": 1.17
+      },
+      {
+        "name": "Strohballen",
+        "x": 4.56,
+        "y": 2.92,
+        "w": 1.13,
+        "d": 1.17
+      }
+    ],
+    "items": [
+      {
+        "name": "Dunkles Pferd",
+        "x": 0.68,
+        "y": 1.26,
+        "container": "Holzverschlag"
+      },
+      {
+        "name": "Braunes Pferd",
+        "x": 1.82,
+        "y": 1.42,
+        "container": "Holzverschlag"
+      },
+      {
+        "name": "Hafer und Heu",
+        "x": 0.54,
+        "y": 2.86,
+        "container": "Dreigeteilter Trog"
+      },
+      {
+        "name": "Wasser",
+        "x": 1.96,
+        "y": 2.86,
+        "container": "Dreigeteilter Trog"
+      },
+      {
+        "name": "Heu",
+        "x": 4.56,
+        "y": 0.35,
+        "container": "Heuballen"
+      },
+      {
+        "name": "Stroh",
+        "x": 4.56,
+        "y": 3.24,
+        "container": "Strohballen"
+      }
+    ],
+    "openCourt": true,
+    "description": {
+      "Offene Hofseite": "Der Stall ist über seine ganze Breite von 5,20 m zum Innenhof offen. Unter dem tragenden Querbalken gibt es weder Tür noch Tor.",
+      "Pferde": "Das braune Pferd mit Blesse steht rechts an der Seitenpforte, das dunklere Pferd links im Verschlag. Beide können über die niedrige Vorderwand in den Hof schauen. Die beiden Pferde heben und senken unabhängig voneinander den Kopf, schauen leicht zur Seite, kauen mit Pausen und schlagen gelegentlich mit dem Schweif.",
+      "Futter und Wasser": "Vor der festen Vorderwand ist der dreigeteilte Holztrog fest montiert. Von links nach rechts enthält er Hafer, Heu und Wasser in drei getrennten Fächern. Rechts lagern hinten Heuballen und vorn Strohballen. Der Weg zwischen den Ballen zur Schmiede bleibt frei.",
+      "Alltag und Licht": "Auf dem linken Eckpfosten des Verschlags steht eine erloschene Kerzenlaterne. Im Verschlag und an den Ballen liegt loses Heu und Stroh."
+    },
+    "horses": [
+      1.82,
+      0.68
+    ],
+    "sideGate": {
+      "x": 2.44,
+      "y": 0.91,
+      "span": 1.49
+    },
+    "lights": [
+      {
+        "x": 0.124,
+        "y": 2.487,
+        "base": 1.299,
+        "mount": "Laterne"
+      }
+    ],
+    "floorFinish": "Stampflehm"
+  },
+  "R8": {
+    "name": "Schmiede",
+    "floor": 0,
+    "wing": 1,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R7",
+      "T1"
+    ],
+    "use": "Werkzeuge und Beschläge",
+    "furniture": [
+      {
+        "name": "Schmiedeofen",
+        "x": 2.6,
+        "y": 0.68,
+        "w": 1.76,
+        "d": 1.04
+      },
+      {
+        "name": "Blasebalg",
+        "x": 1.05,
+        "y": 0.72,
+        "w": 1.26,
+        "d": 0.68
+      },
+      {
+        "name": "Amboss",
+        "x": 2.6,
+        "y": 1.95,
+        "w": 0.94,
+        "d": 0.82,
+        "stockOffset": 0.045
+      },
+      {
+        "name": "Kohletrog",
+        "x": 4.04,
+        "y": 0.59,
+        "w": 0.94,
+        "d": 0.64
+      },
+      {
+        "name": "Werkzeugwand",
+        "x": 0.23,
+        "y": 2.37,
+        "w": 0.44,
+        "d": 1.09
+      },
+      {
+        "name": "Wagenräder und Ketten",
+        "x": 4.94,
+        "y": 0.83,
+        "w": 0.49,
+        "d": 1.06
+      }
+    ],
+    "items": [],
+    "openCourt": true,
+    "weight": {"x": 0.80, "y": 2.88, "radius": 0.161},
+    "floorFinish": "Basaltplatten",
+    "lights": [
+      {
+        "mount": "Trennwand",
+        "x": 0.42,
+        "y": 3.09,
+        "base": 1.46
+      }
+    ],
+    "description": {
+      "Offen zum Innenhof": "Die gesamte 5,20 m breite Hofseite bleibt unter dem tragenden Holzbalken offen. Der Zugang hat weder Tür noch Schwelle.",
+      "Schmiedearbeit": "Ein großer Blasebalg führt Luft in die Esse. Der Ambossfuß ruht vollständig auf einem 82 cm breiten Holzklotz mit zwei Eisenreifen und ist mit Klammern gesichert. Am Ofen steht ein Holzkohletrog.",
+      "Werkzeug": "Vorne links liegt das Eisengewicht mit der Öse unter dem Werkzeugbrett. Zwei Zangen und drei Hämmer hängen in geschmiedeten Haltern. Über den Wagenrädern hängen drei Ketten an Haken. Der Weg zur Turmtür bleibt frei. Die seitliche Verbindung zum Stall bleibt geschlossen."
+    }
+  },
+  "R1-1": {
+    "name": "Schlafzimmer",
+    "floor": 1,
+    "wing": 0,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T1",
+      "R2-1"
+    ],
+    "use": "Schlafgemach des Burgherrn",
+    "furniture": [
+      {
+        "name": "Doppelhimmelbett",
+        "x": 2.6,
+        "y": 1.15,
+        "w": 1.94,
+        "d": 2.14
+      },
+      {
+        "name": "Nachtschrank links",
+        "x": 1.29,
+        "y": 0.53,
+        "w": 0.52,
+        "d": 0.48
+      },
+      {
+        "name": "Nachtschrank rechts",
+        "x": 3.91,
+        "y": 0.53,
+        "w": 0.52,
+        "d": 0.48
+      },
+      {
+        "name": "Frisierkommode",
+        "x": 2.6,
+        "y": 3.29,
+        "w": 1.48,
+        "d": 0.52
+      },
+      {
+        "name": "Waschbecken",
+        "x": 4.72,
+        "y": 0.62,
+        "w": 0.72,
+        "d": 0.56
+      }
+    ],
+    "items": [
+      {
+        "name": "Kamm und Bürste",
+        "x": 2.13,
+        "y": 3.18,
+        "container": "Frisierkommode"
+      },
+      {
+        "name": "Spiegel und Gefäße",
+        "x": 3.04,
+        "y": 3.34,
+        "container": "Frisierkommode"
+      },
+      {
+        "name": "Wasserkrug und Tuch",
+        "x": 4.96,
+        "y": 0.6,
+        "container": "Waschbecken"
+      }
+    ],
+    "description": {
+      "Schlafplatz": "Zwischen den Außenfenstern steht ein breites Doppelbett mit vier gedrechselten Pfosten, einem Himmel und zurückgebundenen roten Vorhängen. Zwei Kissen liegen am Kopfende. Links und rechts steht jeweils ein kleiner Nachtschrank mit einer Kerze.",
+      "Frisierplatz": "Zwischen den Hoffenstern steht die einzige Kommode des Zimmers. Sie trägt einen ovalen Spiegel in einem verzierten Holzrahmen. Auf der Platte liegen Kamm und Bürste neben kleinen Gefäßen.",
+      "Waschplatz": "Rechts neben dem rechten Nachtschrank steht ein kleines Waschbecken auf einem offenen Holzgestell mit Wasserkrug und Tuch.",
+      "Wege": "Rechts vom Bett führt ein offener Durchgang zum Ankleidezimmer R2-1. Links führt eine Holztür zum Treppenabsatz von T1."
+    },
+    "lights": [
+      {
+        "x": 1.29,
+        "y": 0.53,
+        "base": 0.678,
+        "mount": "Nachtschrank"
+      },
+      {
+        "x": 3.91,
+        "y": 0.53,
+        "base": 0.678,
+        "mount": "Nachtschrank"
+      }
+    ],
+    "floorFinish": "Breite Eschendielen"
+  },
+  "R2-1": {
+    "name": "Ankleidezimmer",
+    "floor": 1,
+    "wing": 0,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R1-1",
+      "T2"
+    ],
+    "use": "Kleider, Anzüge und Spiegel",
+    "furniture": [
+      {
+        "name": "Kleiderstange",
+        "x": 2.15,
+        "y": 0.49,
+        "w": 3.54,
+        "d": 0.56,
+        "slots": 4
+      },
+      {
+        "name": "Anzugstange",
+        "x": 2.45,
+        "y": 3.11,
+        "w": 2.88,
+        "d": 0.56,
+        "slots": 3
+      },
+      {
+        "name": "Standspiegel",
+        "x": 4.88,
+        "y": 1.8,
+        "w": 0.41,
+        "d": 1.23
+      },
+      {
+        "name": "Samthocker",
+        "x": 3.43,
+        "y": 1.31,
+        "w": 0.54,
+        "d": 0.54
+      },
+      {
+        "name": "Samthocker",
+        "x": 3.43,
+        "y": 2.29,
+        "w": 0.54,
+        "d": 0.54
+      }
+    ],
+    "items": [
+      {
+        "name": "Vier Damenkleider",
+        "x": 0.89,
+        "y": 0.49,
+        "container": "Kleiderstange"
+      },
+      {
+        "name": "Drei Herrenanzüge",
+        "x": 1.57,
+        "y": 3.11,
+        "container": "Anzugstange"
+      }
+    ],
+    "description": {
+      "Zugang": "Vom Schlafzimmer R1-1 führt ein 90 cm breiter Durchgang in das Ankleidezimmer.",
+      "Garderobe": "An der äußeren Kleiderstange hängen vier lange Damenkleider mit unterschiedlichen Ausschnitten, Ärmeln und Saumborten. Die hofseitige Stange trägt drei Herrenanzüge aus Wams und Beinlingen.",
+      "Anprobe": "Gegenüber dem Eingang steht ein großer, hochovaler Spiegel im geschnitzten Holzrahmen. Davor stehen zwei runde Hocker mit dicken roten Samtpolstern, Knöpfen und einer geflochtenen Borte. Eine Kerze hängt neben dem Spiegel, eine weitere an der Außenwand neben der Stegtür.",
+      "Steg durch T2": "Zwei schmale Schiebetüren begrenzen den Steg auf +2,80 m. Der 90 cm breite Holzsteg mit Geländer führt ebenerdig zur Lesestube. Die Mitte des Schachts bleibt frei."
+    },
+    "lights": [
+      {
+        "x": 4.83,
+        "y": 0.048,
+        "base": 1.27,
+        "mount": "Wand"
+      },
+      {
+        "x": 4.94,
+        "y": 2.62,
+        "base": 1.27,
+        "mount": "Seitenwand"
+      }
+    ],
+    "floorFinish": "Eichenparkett"
+  },
+  "R3-1": {
+    "name": "Lesestube",
+    "floor": 1,
+    "wing": 3,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T2",
+      "R4-1"
+    ],
+    "use": "Rückzugsort zum Lesen",
+    "furniture": [
+      {
+        "name": "Lehnsessel",
+        "x": 1.45,
+        "y": 0.89,
+        "w": 1.04,
+        "d": 1.04
+      },
+      {
+        "name": "Beistelltisch",
+        "x": 2.52,
+        "y": 1.07,
+        "w": 0.86,
+        "d": 0.86
+      },
+      {
+        "name": "Spirituosenregal",
+        "x": 3.65,
+        "y": 0.36,
+        "w": 1.12,
+        "d": 0.47
+      },
+      {
+        "name": "Stuhl links",
+        "x": 1.67,
+        "y": 2.77,
+        "w": 0.57,
+        "d": 0.59
+      },
+      {
+        "name": "Stuhl rechts",
+        "x": 3.46,
+        "y": 2.77,
+        "w": 0.57,
+        "d": 0.59
+      }
+    ],
+    "items": [
+      {
+        "name": "Aschenbecher und Zigarren",
+        "x": 2.73,
+        "y": 1.21,
+        "container": "Beistelltisch"
+      },
+      {
+        "name": "Buch",
+        "x": 2.29,
+        "y": 1.05,
+        "container": "Beistelltisch"
+      },
+      {
+        "name": "Whisky und Karaffen",
+        "x": 3.94,
+        "y": 0.36,
+        "container": "Spirituosenregal"
+      }
+    ],
+    "description": {
+      "Leseplatz": "Am Außenfenster steht ein tief gepolsterter Lehnsessel mit hoher Rückenlehne, rotem Bezug und breiten Armlehnen. Auf dem runden Beistelltisch stehen ein Kerzenhalter und ein Aschenbecher neben einer offenen Zigarrenkiste und einem Buch.",
+      "Sitzgruppe": "Zwei zusätzliche Holzstühle mit gepolsterten Sitzen stehen dem Sessel gegenüber. Der Weg zum Durchgang zur Bibliothek R4-1 bleibt frei.",
+      "Spirituosen": "Im kleinen Regal stehen Whisky und weitere Spirituosen in Flaschen und Karaffen. Auf dem unteren Bord stehen Becher.",
+      "Gemälde": "Ein Burgpanorama und ein Segelboot hängen zwischen den Fenstern. An der Stirnwand hängt ein Stillleben mit Früchten im Holzrahmen.",
+      "Steg durch T2": "Zwei schmale Schiebetüren begrenzen den Steg auf +2,80 m. Der 90 cm breite Holzsteg mit Geländer führt ebenerdig zum Ankleidezimmer. Die Mitte des Schachts bleibt frei."
+    },
+    "lights": [
+      {
+        "x": 2.49,
+        "y": 0.78,
+        "base": 0.687,
+        "mount": "Tisch"
+      },
+      {
+        "x": 3.24,
+        "y": 0.35,
+        "base": 1.145,
+        "mount": "Regal"
+      }
+    ],
+    "paintings": [
+      {
+        "name": "Burgpanorama",
+        "wall": "outer",
+        "offset": 2.51,
+        "width": 1.42,
+        "height": 0.77
+      },
+      {
+        "name": "Segelboot",
+        "wall": "court",
+        "offset": 2.6,
+        "width": 1.21,
+        "height": 0.79
+      },
+      {
+        "name": "Stillleben",
+        "wall": "left",
+        "offset": 1.81,
+        "width": 1.03,
+        "height": 0.89
+      }
+    ],
+    "floorFinish": "Dunkle Dielen"
+  },
+  "R4-1": {
+    "name": "Bibliothek",
+    "floor": 1,
+    "wing": 3,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R3-1",
+      "T3"
+    ],
+    "use": "Büchersammlung",
+    "furniture": [
+      {
+        "name": "Bücherregal I",
+        "x": 2.6,
+        "y": 0.36,
+        "w": 1.84,
+        "d": 0.43,
+        "face": "court"
+      },
+      {
+        "name": "Bücherregal II",
+        "x": 2.6,
+        "y": 3.24,
+        "w": 1.72,
+        "d": 0.43,
+        "face": "outer"
+      },
+      {
+        "name": "Bücherregal III",
+        "x": 0.32,
+        "y": 0.76,
+        "w": 0.43,
+        "d": 1.04,
+        "face": "right"
+      }
+    ],
+    "items": [],
+    "lights": [
+      {
+        "x": 4.78,
+        "y": 0.31,
+        "base": 1.51,
+        "mount": "Wand"
+      },
+      {
+        "x": 4.78,
+        "y": 3.29,
+        "base": 1.51,
+        "mount": "Hofwand"
+      },
+      {
+        "x": 0.32,
+        "y": 2.88,
+        "base": 1.51,
+        "mount": "Trennwand"
+      }
+    ],
+    "description": {
+      "Bücherregale": "Zwei hohe Holzregale stehen einander zwischen den Fenstern gegenüber. Ein schmaleres drittes Regal steht neben dem Durchgang zur Lesestube. Auf den fünf Böden jedes Regals stehen unterschiedlich hohe und breite Bücher mit farbigen Einbänden, erhabenen Bünden und einzelnen Goldprägungen.",
+      "Boden und Licht": "Breite Holzdielen und drei schmiedeeiserne Wandleuchter mit Wachskerzen prägen den schlichten Raum. Die Mitte bleibt frei.",
+      "Zugang": "Ein offener Durchgang verbindet die Bibliothek mit der Lesestube R3-1."
+    },
+    "floorFinish": "Buchendielen"
+  },
+  "R5-1": {
+    "name": "Kaminzimmer",
+    "floor": 1,
+    "wing": 2,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T3",
+      "R6-1"
+    ],
+    "use": "Geselligkeit am Feuer",
+    "furniture": [
+      {
+        "name": "Offener Kamin",
+        "x": 2.6,
+        "y": 0.61,
+        "w": 1.84,
+        "d": 0.96
+      },
+      {
+        "name": "Samtsessel links",
+        "x": 1.13,
+        "y": 2.76,
+        "w": 1.12,
+        "d": 1.12
+      },
+      {
+        "name": "Samtsessel rechts",
+        "x": 4.07,
+        "y": 2.76,
+        "w": 1.12,
+        "d": 1.12
+      }
+    ],
+    "items": [],
+    "rug": {
+      "x": 2.6,
+      "y": 2.03,
+      "w": 2.65,
+      "d": 1.55
+    },
+    "hangings": [
+      {
+        "wall": "left",
+        "offset": 0.73,
+        "w": 0.94
+      },
+      {
+        "wall": "right",
+        "offset": 0.73,
+        "w": 0.94
+      },
+      {
+        "wall": "court",
+        "offset": 2.6,
+        "w": 1.83
+      }
+    ],
+    "lights": [
+      {
+        "x": 1.92,
+        "y": 0.68,
+        "base": 1.46,
+        "mount": "Kaminsims"
+      },
+      {
+        "x": 3.28,
+        "y": 0.68,
+        "base": 1.46,
+        "mount": "Kaminsims"
+      }
+    ],
+    "description": {
+      "Feuerstelle": "Zwischen den Außenfenstern brennt ein offenes Holzfeuer. Über der steinernen Einfassung stehen zwei Kerzen auf dem Kaminsims. Auf dem Steinboden der Feuerstelle liegt ein eiserner Rost.",
+      "Sitzgruppe": "Zwei tiefe, zum Feuer gedrehte Samtsessel mit weichen Armlehnen und hellen Kissen flankieren einen gemusterten Wollteppich mit Fransen. Der Weg zwischen den Sesseln bleibt frei.",
+      "Wandstoffe": "Drei gewebte Wandteppiche mit goldfarbenen Ranken und Rauten sowie geraffte Vorhänge an den Außenfenstern geben dem Raum warme Farben.",
+      "Zugang": "Links führt eine Tür zum Treppenabsatz von T3. Rechts führt ein offener Durchgang zum Arbeitszimmer R6-1."
+    },
+    "floorFinish": "Geräucherte Eiche"
+  },
+  "R6-1": {
+    "name": "Arbeitszimmer",
+    "floor": 1,
+    "wing": 2,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R5-1",
+      null
+    ],
+    "use": "Schreibtisch, Karten und Briefe",
+    "furniture": [
+      {
+        "name": "Sekretär",
+        "x": 2.49,
+        "y": 0.78,
+        "w": 2.32,
+        "d": 1.12
+      },
+      {
+        "name": "Ledersessel",
+        "x": 2.65,
+        "y": 1.99,
+        "w": 0.95,
+        "d": 0.95
+      },
+      {
+        "name": "Anrichte",
+        "x": 4.78,
+        "y": 1.78,
+        "w": 0.55,
+        "d": 1.54
+      },
+      {
+        "name": "Standuhr",
+        "x": 0.49,
+        "y": 0.38,
+        "w": 0.74,
+        "d": 0.5
+      }
+    ],
+    "items": [
+      {
+        "name": "Brief, Tinte und Feder",
+        "x": 2.18,
+        "y": 1.05,
+        "container": "Sekretär"
+      },
+      {
+        "name": "Whisky und zwei Gläser",
+        "x": 4.78,
+        "y": 1.39,
+        "container": "Anrichte"
+      },
+      {
+        "name": "Aschenbecher und Zigarren",
+        "x": 4.78,
+        "y": 2.17,
+        "container": "Anrichte"
+      }
+    ],
+    "lights": [
+      {
+        "x": 1.57,
+        "y": 0.8,
+        "base": 0.814,
+        "mount": "Sekretär"
+      },
+      {
+        "x": 4.87,
+        "y": 1.13,
+        "base": 0.921,
+        "mount": "Anrichte"
+      }
+    ],
+    "floorFinish": "Nussbaumdielen",
+    "description": {
+      "Schreibplatz": "Ein schwerer Sekretär mit breiter Schreibplatte, zwei Schubladenblöcken und einem Aufsatz für Briefe steht zwischen den Außenfenstern. Auf der ledernen Schreibunterlage liegt ein Brief. Tintenfass, Feder und ein Kerzenhalter stehen griffbereit. Davor steht ein tiefer Ledersessel mit gepolsterten Armlehnen und geknöpfter Rückenlehne.",
+      "Anrichte": "An der rechten Wand steht eine kleine Anrichte mit einer Flasche Whisky, zwei Gläsern, einem Aschenbecher und einer offenen Zigarrenkiste.",
+      "Zugang": "Links führt ein offener Durchgang zum Kaminzimmer R5-1.",
+      "Standuhr": "Neben dem Sekretär steht eine hohe Standuhr mit Glastür. Das Pendel tickt im Sekundentakt. Mit dem Aufziehschlüssel hebt man das Gewicht des Schlagwerks. Stehen beide Zeiger auf zwölf und ist das Werk aufgezogen, beginnt die Folge von zwölf Schlägen für Rätsel 9a."
+    }
+  },
+  "R7-1": {
+    "name": "Waffenkammer",
+    "floor": 1,
+    "wing": 1,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      null,
+      "R8-1"
+    ],
+    "use": "Ausstellung der Prunkwaffen",
+    "furniture": [
+      {
+        "name": "Prunkrüstung I",
+        "x": 0.96,
+        "y": 0.61,
+        "w": 0.92,
+        "d": 0.72
+      },
+      {
+        "name": "Prunkrüstung II",
+        "x": 4.24,
+        "y": 0.61,
+        "w": 0.92,
+        "d": 0.72
+      },
+      {
+        "name": "Vitrine I",
+        "x": 2.6,
+        "y": 0.61,
+        "w": 1.94,
+        "d": 0.69
+      },
+      {
+        "name": "Vitrine II",
+        "x": 2.6,
+        "y": 3.0,
+        "w": 1.94,
+        "d": 0.69
+      }
+    ],
+    "items": [
+      {
+        "name": "Rubin- und Diamantschwert",
+        "x": 2.12,
+        "y": 0.61,
+        "container": "Vitrine I"
+      },
+      {
+        "name": "Smaragd- und Diamantschwert",
+        "x": 3.08,
+        "y": 3.0,
+        "container": "Vitrine II"
+      }
+    ],
+    "lights": [],
+    "chandelier": {
+      "x": 2.6,
+      "y": 1.8,
+      "r": 0.633,
+      "count": 12
+    },
+    "paintings": [
+      {
+        "name": "Die Schlacht am Fluss",
+        "wall": "outer",
+        "offset": 2.6,
+        "width": 1.87,
+        "height": 0.95,
+        "theme": "river",
+        "center": 1.715
+      },
+      {
+        "name": "Die Belagerung",
+        "wall": "court",
+        "offset": 2.6,
+        "width": 1.79,
+        "height": 0.93,
+        "theme": "siege",
+        "center": 1.715
+      },
+      {
+        "name": "König mit Schwert",
+        "wall": "left",
+        "offset": 1.08,
+        "width": 1.02,
+        "height": 1.34,
+        "theme": "sword",
+        "center": 1.44
+      },
+      {
+        "name": "König mit Streitaxt",
+        "wall": "left",
+        "offset": 2.52,
+        "width": 1.02,
+        "height": 1.34,
+        "theme": "axe",
+        "center": 1.44
+      }
+    ],
+    "floorFinish": "Zweifarbige Steinfliesen",
+    "description": {
+      "Prunkwaffen": "Im Obergeschoss werden Schmuckwaffen und Prunkrüstungen ausgestellt. Die Waffen für den Kampf stehen in der Waffenkammer R6 im Erdgeschoss. Zwei auf Hochglanz polierte Rüstungen mit vergoldeten Zierleisten flankieren die erste Vitrine.",
+      "Schwertvitrinen": "In zwei gegenüberliegenden Vitrinen liegen zwei Prunkschwerter auf Samt. Diamanten, Smaragde und Rubine schmücken die Griffe, Parierstangen und Knäufe.",
+      "Licht und Gemälde": "Ein großer Kronleuchter mit zwölf Kerzen hängt über dem freien Mittelgang. Zwei Schlachtengemälde zeigen den Kampf am Fluss und die Belagerung einer Burg. Die beiden Königsporträts zeigen einen Schwertträger und einen Herrscher mit Streitaxt.",
+      "Zugang": "Rechts führt ein offener Durchgang zum Gästezimmer R8-1."
+    }
+  },
+  "R8-1": {
+    "name": "Gästezimmer",
+    "floor": 1,
+    "wing": 1,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R7-1",
+      "T1"
+    ],
+    "use": "Unterkunft für Besucher",
+    "furniture": [
+      {
+        "name": "Doppelbett",
+        "x": 2.6,
+        "y": 1.18,
+        "w": 1.94,
+        "d": 2.14
+      },
+      {
+        "name": "Waschtisch",
+        "x": 0.93,
+        "y": 0.63,
+        "w": 1.03,
+        "d": 0.65
+      },
+      {
+        "name": "Wäscheschrank",
+        "x": 4.75,
+        "y": 0.75,
+        "w": 0.56,
+        "d": 1.02
+      }
+    ],
+    "items": [
+      {
+        "name": "Waschschüssel",
+        "x": 0.763,
+        "y": 0.63,
+        "container": "Waschtisch"
+      },
+      {
+        "name": "Wasserkrug",
+        "x": 1.231,
+        "y": 0.556,
+        "container": "Waschtisch"
+      },
+      {
+        "name": "Frische Wäsche",
+        "x": 4.75,
+        "y": 0.75,
+        "container": "Wäscheschrank"
+      }
+    ],
+    "lights": [
+      {
+        "x": 0.56,
+        "y": 3.28,
+        "base": 1.44,
+        "mount": "Hofwand"
+      },
+      {
+        "x": 4.58,
+        "y": 3.28,
+        "base": 1.44,
+        "mount": "Hofwand"
+      }
+    ],
+    "floorFinish": "Helle Kieferndielen",
+    "description": {
+      "Gästebett": "Ein Doppelbett mit gedrechselten Pfosten, zwei Leinenkissen und einer grünen Wolldecke steht zwischen den Außenfenstern. Zwei Wandleuchter erhellen den Weg am Fußende.",
+      "Waschplatz": "Auf dem kleinen Waschtisch stehen eine helle Waschschüssel und ein gefüllter Wasserkrug. Ein Handtuch hängt über der Vorderkante. Die untere Ablage bietet Platz für frische Wäsche.",
+      "Schrank": "An der rechten Wand steht ein kleiner Holzschrank mit offenen Fächern und einer unteren Schranktür. Die gefaltete Wäsche lässt sich zwischen Schrank und Waschtisch umräumen.",
+      "Zugänge": "Links geht es in die Ausstellung der Prunkwaffen R7-1. Die zweiflügelige Tür rechts führt zum Absatz von T1."
+    }
+  },
+  "R1-2-R2-2": {
+    "name": "Ballsaal",
+    "floor": 2,
+    "wing": 0,
+    "left": 5.4,
+    "width": 10.8,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "court": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T1",
+      "T2"
+    ],
+    "use": "Tanz und festliche Empfänge",
+    "furniture": [
+      {
+        "name": "Offener Kamin I",
+        "x": 2.6,
+        "y": 0.51,
+        "w": 1.84,
+        "d": 0.96
+      },
+      {
+        "name": "Offener Kamin II",
+        "x": 8.2,
+        "y": 0.51,
+        "w": 1.84,
+        "d": 0.96
+      }
+    ],
+    "items": [],
+    "lights": [
+      {
+        "mount": "Wand",
+        "x": 0.32,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 1.86,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 3.34,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 4.87,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 5.93,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 7.46,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 8.94,
+        "y": 0.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Wand",
+        "x": 10.48,
+        "y": 0.017,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 0.32,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 1.86,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 3.34,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 4.87,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 5.93,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 7.46,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 8.94,
+        "y": 3.3,
+        "base": 1.42
+      },
+      {
+        "mount": "Hofwand",
+        "x": 10.48,
+        "y": 3.3,
+        "base": 1.42
+      }
+    ],
+    "chandelier": {
+      "x": 5.4,
+      "y": 1.8,
+      "r": 1.12,
+      "count": 24,
+      "inner": 12
+    },
+    "paintings": [
+      {
+        "name": "Ahnenbild 1",
+        "wall": "outer",
+        "offset": 5.4,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor0"
+      },
+      {
+        "name": "Ahnenbild 2",
+        "wall": "court",
+        "offset": 2.6,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor1"
+      },
+      {
+        "name": "Ahnenbild 3",
+        "wall": "court",
+        "offset": 5.4,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor2"
+      },
+      {
+        "name": "Ahnenbild 4",
+        "wall": "court",
+        "offset": 8.2,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor3"
+      },
+      {
+        "name": "Ahnenbild 5",
+        "wall": "left",
+        "offset": 0.86,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor4"
+      },
+      {
+        "name": "Ahnenbild 6",
+        "wall": "left",
+        "offset": 2.74,
+        "width": 0.76,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor5"
+      },
+      {
+        "name": "Ahnenbild 7",
+        "wall": "right",
+        "offset": 1.59,
+        "width": 0.69,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor6"
+      },
+      {
+        "name": "Ahnenbild 8",
+        "wall": "right",
+        "offset": 2.4,
+        "width": 0.69,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor7"
+      },
+      {
+        "name": "Ahnenbild 9",
+        "wall": "right",
+        "offset": 3.21,
+        "width": 0.69,
+        "height": 1.13,
+        "center": 1.48,
+        "theme": "ancestor8"
+      }
+    ],
+    "floorFinish": "Marmor mit dunkler Bordüre und Windrose",
+    "description": {
+      "Tanzfläche": "R1-2 und R2-2 bilden einen durchgehenden Saal ohne Trennwand. Die Tanzfläche aus Marmor bleibt frei.",
+      "Fenster und Feuer": "An allen acht Fenstern hängen geraffte rote Samtvorhänge mit goldenen Kordeln. Zwei offene Kamine liegen zwischen den Außenfenstern.",
+      "Ahnengalerie": "Neun gerahmte Porträts und 16 Wandleuchter schmücken die Wände. Über der Windrose hängt ein zweistufiger Kronleuchter mit 36 Kerzen und 2,24 m Durchmesser.",
+      "Zugang": "Eine zweiflügelige Tür führt zum Treppenturm T1 auf +5,60 m.",
+      "Steg durch T2": "Die beiden Zugänge auf +5,60 m sind offen. Der 90 cm breite Holzsteg mit Geländer führt ebenerdig zum Rittersaal. Die Mitte des Schachts bleibt frei."
+    }
+  },
+  "R3-2-R4-2": {
+    "name": "Rittersaal",
+    "floor": 2,
+    "wing": 3,
+    "left": 5.4,
+    "width": 10.8,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "court": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T2",
+      "T3"
+    ],
+    "use": "Festmähler und Versammlungen",
+    "furniture": [
+      {
+        "name": "Rittertafel",
+        "x": 5.9,
+        "y": 1.8,
+        "w": 8.0,
+        "d": 0.96
+      },
+      {
+        "name": "Offener Kamin",
+        "x": 0.51,
+        "y": 1.8,
+        "w": 0.96,
+        "d": 1.84
+      }
+    ],
+    "items": [],
+    "floorFinish": "Geräucherte Eiche",
+    "chairs": [
+      {
+        "x": 2.3,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 3.1,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 3.9,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 4.7,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 5.5,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 6.3,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 7.1,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 7.9,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 8.7,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 9.5,
+        "y": 1.1,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 2.3,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 3.1,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 3.9,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 4.7,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 5.5,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 6.3,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 7.1,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 7.9,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 8.7,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      },
+      {
+        "x": 9.5,
+        "y": 2.5,
+        "w": 0.426,
+        "d": 0.44
+      }
+    ],
+    "lights": [
+      {
+        "mount": "Kerzenhalter",
+        "x": 2.7,
+        "y": 1.8,
+        "base": 0.94
+      },
+      {
+        "mount": "Dreiarmiger Leuchter",
+        "x": 4.3,
+        "y": 1.8,
+        "base": 1.09
+      },
+      {
+        "mount": "Kerzenhalter",
+        "x": 5.9,
+        "y": 1.8,
+        "base": 0.94
+      },
+      {
+        "mount": "Dreiarmiger Leuchter",
+        "x": 7.5,
+        "y": 1.8,
+        "base": 1.09
+      },
+      {
+        "mount": "Kerzenhalter",
+        "x": 9.1,
+        "y": 1.8,
+        "base": 0.94
+      }
+    ],
+    "paintings": [
+      {
+        "name": "Schlacht am Fluss",
+        "wall": "outer",
+        "offset": 2.6,
+        "width": 2.0,
+        "height": 1.16,
+        "theme": "river",
+        "center": 1.51
+      },
+      {
+        "name": "Schwertritter",
+        "wall": "outer",
+        "offset": 5.4,
+        "width": 1.04,
+        "height": 1.4,
+        "theme": "knight-sword",
+        "center": 1.51
+      },
+      {
+        "name": "Belagerung",
+        "wall": "court",
+        "offset": 8.2,
+        "width": 2.0,
+        "height": 1.16,
+        "theme": "siege",
+        "center": 1.51
+      },
+      {
+        "name": "Ritter mit Streitaxt",
+        "wall": "court",
+        "offset": 5.4,
+        "width": 1.04,
+        "height": 1.4,
+        "theme": "knight-axe",
+        "center": 1.51
+      }
+    ],
+    "description": {
+      "Rittertafel": "Die acht Meter lange Tafel steht längs im Saal. Je zehn Holzstühle stehen auf den beiden Seiten. Beide Stirnseiten bleiben für den Weg vom Treppenturm zum Kamin frei.",
+      "Gedecke": "Jeder Platz hat einen Teller, einen Becher und Besteck. Drei einzelne Kerzenhalter und zwei dreiarmige Leuchter stehen auf einem schmalen Läufer.",
+      "Kamin und Wandbilder": "Über dem offenen Feuer an der Stirnwand hängen zwei gekreuzte Schwerter. Zwei Ritterporträts, eine Schlacht am Fluss und eine Belagerung schmücken die Längswände.",
+      "Zugang": "Die zweiflügelige Tür am anderen Ende der Tafel führt zur Wendeltreppe T3.",
+      "Steg durch T2": "Die beiden Zugänge auf +5,60 m sind offen. Der 90 cm breite Holzsteg mit Geländer führt ebenerdig zum Ballsaal. Die Mitte des Schachts bleibt frei."
+    }
+  },
+  "R5-2-R6-2": {
+    "name": "Burgkapelle",
+    "floor": 2,
+    "wing": 2,
+    "left": 5.4,
+    "width": 10.8,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "court": [
+      1.05,
+      4.15,
+      6.65,
+      9.75
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      "T3",
+      null
+    ],
+    "use": "Gottesdienste und Andacht",
+    "furniture": [
+      {
+        "name": "Altar",
+        "x": 9.95,
+        "y": 1.8,
+        "w": 0.68,
+        "d": 1.38
+      },
+      {
+        "name": "Kanzel",
+        "x": 8.14,
+        "y": 0.84,
+        "w": 0.84,
+        "d": 0.94
+      },
+      {
+        "name": "Pfeifenorgel",
+        "x": 0.41,
+        "y": 0.78,
+        "w": 0.58,
+        "d": 1.04
+      },
+      {
+        "name": "Orgelbank",
+        "x": 1.12,
+        "y": 0.78,
+        "w": 0.31,
+        "d": 0.78
+      }
+    ],
+    "items": [],
+    "floorFinish": "Kalksteinplatten",
+    "pews": [
+      {
+        "x": 2.28,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 2.28,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 3.2,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 3.2,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 4.12,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 4.12,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 5.04,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 5.04,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 5.96,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 5.96,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 6.88,
+        "y": 0.82,
+        "w": 0.48,
+        "d": 1.04
+      },
+      {
+        "x": 6.88,
+        "y": 2.78,
+        "w": 0.48,
+        "d": 1.04
+      }
+    ],
+    "lights": [
+      {
+        "mount": "Altar",
+        "x": 9.99,
+        "y": 1.29,
+        "base": 0.931
+      },
+      {
+        "mount": "Altar",
+        "x": 9.99,
+        "y": 2.31,
+        "base": 0.931
+      },
+      {
+        "mount": "Hofwand",
+        "x": 2.66,
+        "y": 3.3,
+        "base": 1.36
+      },
+      {
+        "mount": "Wand",
+        "x": 5.4,
+        "y": 0.3,
+        "base": 1.36
+      },
+      {
+        "mount": "Hofwand",
+        "x": 8.15,
+        "y": 3.3,
+        "base": 1.36
+      }
+    ],
+    "description": {
+      "Altarraum": "Die katholische Burgkapelle ist schlicht eingerichtet. Unter einem hölzernen Kruzifix steht ein kleiner Altar mit hellem Leinentuch, Messbuch und zwei Kerzen.",
+      "Kanzel": "Die niedrige Holzkanzel steht seitlich vor den Bänken. Ihr Zugang auf der Altarseite bleibt offen.",
+      "Sitzreihen": "Sechs Reihen einfacher Holzbänke mit Kniebrettern lassen einen 92 Zentimeter breiten Mittelgang frei. Drei Wandleuchter erhellen den Raum.",
+      "Orgel": "An der Rückwand neben der Turmtür steht eine kleine Pfeifenorgel mit einem Manual, zwei Registerzügen und eigener Bank."
+    }
+  },
+  "R7-2": {
+    "name": "Schatzkammer",
+    "floor": 2,
+    "wing": 1,
+    "left": 5.4,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "links",
+    "passages": [
+      null,
+      "R8-2"
+    ],
+    "use": "Goldschatz und Königskrone",
+    "furniture": [
+      {
+        "name": "Goldtruhe I",
+        "x": 1.08,
+        "y": 0.56,
+        "w": 1.12,
+        "d": 0.66
+      },
+      {
+        "name": "Goldtruhe II",
+        "x": 4.12,
+        "y": 0.56,
+        "w": 1.12,
+        "d": 0.66
+      },
+      {
+        "name": "Pokalregal",
+        "x": 2.6,
+        "y": 0.39,
+        "w": 1.56,
+        "d": 0.42
+      },
+      {
+        "name": "Kelchregal",
+        "x": 2.6,
+        "y": 3.21,
+        "w": 1.64,
+        "d": 0.42
+      },
+      {
+        "name": "Becherregal",
+        "x": 0.34,
+        "y": 1.99,
+        "w": 0.44,
+        "d": 1.4
+      },
+      {
+        "name": "Kronenvitrine",
+        "x": 2.6,
+        "y": 1.8,
+        "w": 0.84,
+        "d": 0.78
+      }
+    ],
+    "items": [
+      {
+        "name": "Goldmünzen",
+        "container": "Goldtruhe I",
+        "x": 1.08,
+        "y": 0.56
+      },
+      {
+        "name": "Goldmünzen",
+        "container": "Goldtruhe II",
+        "x": 4.12,
+        "y": 0.56
+      },
+      {
+        "name": "Königskrone",
+        "container": "Kronenvitrine",
+        "x": 2.6,
+        "y": 1.8
+      }
+    ],
+    "floorFinish": "Schieferplatten",
+    "lights": [
+      {
+        "mount": "Hofwand",
+        "x": 1.58,
+        "y": 3.3,
+        "base": 1.27
+      },
+      {
+        "mount": "Hofwand",
+        "x": 3.62,
+        "y": 3.3,
+        "base": 1.27
+      }
+    ],
+    "description": {
+      "Goldtruhen": "Zwei beschlagene Holztruhen stehen offen an der Außenwand. Zwischen losen Goldmünzen ragen unterschiedlich hohe Münzstapel auf.",
+      "Regale": "In drei Regalen stehen 42 Becher, Kelche und Henkelpokale aus Gold, Silber und teilvergoldetem Silber. Schmale Zierringe und gefasste Smaragde, Rubine, Opale und Türkise schmücken die Gefäße.",
+      "Krone": "In der freistehenden Vitrine liegt eine goldene Krone auf rotem Samt. Diamanten und Rubine sitzen im Reif und auf den Spitzen.",
+      "Zugang": "Die Alchemistenkammer R8-2 verbindet die Schatzkammer mit Treppenturm T1."
+    }
+  },
+  "R8-2": {
+    "name": "Alchemistenkammer",
+    "floor": 2,
+    "wing": 1,
+    "left": -0.2,
+    "width": 5.2,
+    "depth": 4.0,
+    "outer": [
+      1.05,
+      4.15
+    ],
+    "court": [
+      1.05,
+      4.15
+    ],
+    "door": null,
+    "hinge": "rechts",
+    "passages": [
+      "R7-2",
+      "T1"
+    ],
+    "use": "Alchemistische Werkstatt",
+    "furniture": [
+      {
+        "name": "Feuerstelle mit Kessel",
+        "x": 2.6,
+        "y": 0.65,
+        "w": 2.12,
+        "d": 1.04
+      },
+      {
+        "name": "Arbeitsbank",
+        "x": 2.6,
+        "y": 3.0,
+        "w": 2.52,
+        "d": 0.84
+      },
+      {
+        "name": "Pulverregal",
+        "x": 0.31,
+        "y": 0.79,
+        "w": 0.4,
+        "d": 1.02
+      },
+      {
+        "name": "Flaschenregal",
+        "x": 4.89,
+        "y": 0.79,
+        "w": 0.4,
+        "d": 1.02
+      }
+    ],
+    "items": [
+      {
+        "name": "Reagenzgläser",
+        "container": "Arbeitsbank",
+        "x": 2.19,
+        "y": 2.91
+      },
+      {
+        "name": "Erlenmeyerkolben",
+        "container": "Arbeitsbank",
+        "x": 2.99,
+        "y": 2.92
+      },
+      {
+        "name": "Pulvergläser",
+        "container": "Pulverregal",
+        "x": 0.31,
+        "y": 0.62
+      },
+      {
+        "name": "Flüssigkeiten",
+        "container": "Flaschenregal",
+        "x": 4.89,
+        "y": 0.62
+      }
+    ],
+    "floorFinish": "Eichendielen",
+    "lights": [
+      {
+        "mount": "Arbeitsbank",
+        "x": 1.58,
+        "y": 3.12,
+        "base": 0.865
+      },
+      {
+        "mount": "Hofwand",
+        "x": 3.59,
+        "y": 3.3,
+        "base": 1.39
+      }
+    ],
+    "description": {
+      "Feuerstelle": "Ein eiserner Kessel hängt an einer Kette über dem offenen Feuer zwischen den Außenfenstern. Die Steinplatte schützt die Eichendielen vor der Glut.",
+      "Arbeitsbank": "Auf der gegenüberliegenden Bank stehen sechs Reagenzgläser im Holzständer, drei Erlenmeyerkolben, ein Mörser mit Stößel und eine Kerze.",
+      "Apothekerregale": "An den beiden Stirnwänden stehen verkorkte Apothekergefäße. Breite Gläser fassen Pulver, schmalhalsige Flaschen verschiedenfarbige Flüssigkeiten. Kleine Etiketten und unterschiedliche Füllhöhen unterscheiden die Vorräte.",
+      "Zugang": "Der Mittelgang verbindet die Turmtür T1 mit der Schatzkammer R7-2."
+    }
+  }
+}

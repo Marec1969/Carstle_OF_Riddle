@@ -1,0 +1,20 @@
+{
+  "rolle": "Torwaerter",
+  "name": "Torwärter",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a641dbc81919095203e16f5fbcc",
+  "grundstimme": "Fiktiver alter Ritter und Schlossgeist, männlich, weich schwingende hohle, leicht hauchige und verschlafene sonore Stimme, altmodisches vornehmes Hochdeutsch, leise wehleidig mit komischem Unterton.",
+  "regie_neuer_satz": "Alt, aus der tiefen Brust, bestimmend, trocken und leicht heiser. Kräftige Konsonanten, deutliches stimmhaftes S, kurze gebundene Phrasen, nah und trocken im Studio.",
+  "hoerprobe": "Finger weg von meinen Dosen!",
+  "aufnahme": {
+    "regie": "Deutsche Schauspielprobe. Ein alter Torwärter ertappt jemanden an seinem Regal. Aus der tiefen Brust, hörbar alt und etwas kratzig, mit rauem Knarren auf den betonten Vokalen. Sehr bestimmend, trocken und wach. Kurzer scharfer Einsatz auf Finger weg, dann im selben Atemzug von meinen Dosen, kleine Zäsur vor Fräulein, das tiefer und mit strenger Autorität ausklingt. Natürlich und fließend, ohne zu schreien. Saubere trockene Nahaufnahme.",
+    "text": "Finger weg von meinen Dosen, Fräulein.",
+    "start_s": 0.32,
+    "ende_s": 3.25,
+    "dauer_s": 3.9
+  },
+  "schnitt_nur_muster": "Rohaufnahme 0,10 bis 2,36 s. Zeitdehnung 106/100, leichtes Anrauen, Pegelabgleich. Für diese Probe allein den S-Anteil von 1,933 bis 1,961 s gespiegelt und wiederholt, Höhen über 5,2 kHz angehoben und Endsilbe betont.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "„Dosen“ mit deutlich hörbarem stimmhaftem s. „Fräulein“ ist im Muster entfernt. Die lokale S-Korrektur gilt nur für diesen Satz."
+}

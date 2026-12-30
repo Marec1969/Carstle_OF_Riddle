@@ -1,0 +1,14 @@
+Steuerung	Funktion
+A	Spielmenü öffnen oder bestätigen
+B	Im Menü zurück, im Spiel rechtes Inventar
+Linker Stick hoch/runter	Menüzeile wählen
+Linker Stick links/rechts	Seite der Startpunkte oder Tongruppe wechseln
+Neu starten	Spielbeginn ohne Löschen der drei Speicherplätze
+Linken Stick kurz drücken	Schnellspeichern auf Platz 1
+Linken Stick gedrückt halten	Alternativ das Spielmenü öffnen
+Y	Figur wechseln
+Pflücker	Seitengriff oder Zeigefingerabzug drücken, am Ast erneut drücken
+
+
+Grifftaste (Windows F)	Schiebetür am T2-Steg im ersten Obergeschoss öffnen
+Standuhr im Arbeitszimmer (P)	Griff zum Öffnen, beide Griffe zum Aufziehen, rechts vor und links zurück. Unter Windows F, erneut F, J und K.

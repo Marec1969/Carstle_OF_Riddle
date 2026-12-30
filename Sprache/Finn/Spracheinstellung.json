@@ -1,0 +1,20 @@
+{
+  "rolle": "Finn",
+  "name": "Finn",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b3559213cc08191a01a1d78a8ab22fd",
+  "grundstimme": "Junger männlicher deutscher Schauspieler, etwa 19 Jahre, warmes natürliches mittleres Register, klares, heutiges bundesdeutsches Hochdeutsch, weich und nah, spontan und ruhig entschlossen. Er spricht direkt zu einem vertrauten Freund. Lebendige zusammenhängende Phrasen, klare Nasallaute, glaubwürdige leise Sorge.",
+  "regie_neuer_satz": "Jung, nah und entschlossen. Direkt zu einem Freund sprechen, fließend und in einem Atemzug. Hochdeutsch, deutliche Vokale, nah und trocken aufgenommen.",
+  "hoerprobe": "Lass uns Lina retten!",
+  "aufnahme": {
+    "regie": "Ein ruhiger, entschlossener Aufruf an einen Freund direkt neben dir. Sprich den ganzen Satz in einem natürlichen Atemzug. Lass uns als leichter Auftakt, liebevoller Akzent auf Lina, auf retten fest und zuversichtlich nach unten. Lina deutlich mit langem i und einem sauberen n. Nah und trocken aufgenommen.",
+    "text": "Lass uns Lina retten!",
+    "start_s": 0.32,
+    "ende_s": 2.33,
+    "dauer_s": 3.0
+  },
+  "schnitt_nur_muster": "Variante A. Aus der Rohaufnahme 1,03 bis 2,44 s verwendet. Kurze Randblenden und Spitzenpegel 0,79.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Variante A. „Lass“ mit deutschem a, „Lina“ mit klarem n. Der ursprüngliche Zusatz „Ja“ wurde entfernt."
+}

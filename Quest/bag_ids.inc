@@ -1,0 +1,1 @@
+enum Item {Empty,IronKey,Pole,Apple,Knife,Board,Roll,Mug,Cord,Letter,Stamp,Charcoal,Bread,Reply,Swallow,Sheet,Foot,DancePlan,Invite,Silver,BirdCup,Gold,Jug,Cylinder,Confession,Bell,Hose,Weight,Harness,HatchKey,DungeonKey,Count};

@@ -1,0 +1,20 @@
+{
+  "rolle": "Adelheid",
+  "name": "Freifrau Adelheid",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a7085b881919bd010fdbd9189af",
+  "grundstimme": "Frau um fünfzig, tragfähige hohe und sehr präsente deutsche Stimme, gestochen klare Konsonanten, vornehm und bestimmt, trockene Ironie, natürliches Hochdeutsch.",
+  "regie_neuer_satz": "Klare, tragende Stimme. Vornehm, bestimmt und trocken ironisch. Konrad mit deutlichem K und Akzent auf der ersten Silbe. Nah, trocken, ohne Hintergrund. Exakter Wortlaut, natürliche Wortübergänge.",
+  "hoerprobe": "Konrad? Hast du für dieses Jahr einen neuen Turm bestellt?",
+  "aufnahme": {
+    "regie": "Du siehst das offene Turmdach. Erst Konrad rufen, kurze Denkpause, dann die Frage in aufrichtigem, trockenem Erstaunen. Natürlicher deutscher Dialog in einem Zug, nah und trocken im Studio aufgenommen. Nur der genaue Wortlaut. Den Namen Konrad deutlich aussprechen, betont auf der ersten Silbe, dann in einem Zug freundlich verwundert weiterfragen.",
+    "text": "Konrad? Hast du für dieses Jahr einen neuen Turm bestellt?",
+    "start_s": 0.32,
+    "ende_s": 4.02,
+    "dauer_s": 4.7
+  },
+  "schnitt_nur_muster": "Vorlauf um 0,07 s gekürzt. Kurze Randblenden und Pegelabgleich.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Konrad mit deutlichem K und Akzent auf der ersten Silbe."
+}

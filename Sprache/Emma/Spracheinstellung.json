@@ -1,0 +1,20 @@
+{
+  "rolle": "Emma",
+  "name": "Emma",
+  "sprache": "de",
+  "werkzeug": "Sound / extend_audio",
+  "voice_id": "voice_6b355a3dcc588191b84b1b51e4c7a906",
+  "grundstimme": "Junge Frau um 19, helles klares, waches Mezzo, natürliches bundesdeutsches Hochdeutsch, zupackend, schlagfertig, schnelle zusammenhängende Alltagssprache mit freundlichem Nachdruck.",
+  "regie_neuer_satz": "Jung, hell, zupackend. Kurzer Impuls, dann flüssig weiter. Bei „Pflücker“ auf pf und die Endsilbe achten. Nah, trocken, ohne Hintergrund. Exakter Wortlaut, natürliche Wortübergänge.",
+  "hoerprobe": "Finn, wir brauchen noch mal den Pflücker.",
+  "aufnahme": {
+    "regie": "Du rufst einem Freund durch das Gitter zu, weil dir gerade etwas eingefallen ist. Nach Finn nur kurz absetzen, Rest schwungvoll. Natürlicher deutscher Dialog in einem Zug, nah und trocken im Studio aufgenommen. Nur der genaue Wortlaut.",
+    "text": "Finn, wir brauchen noch mal den Pflücker.",
+    "start_s": 0.32,
+    "ende_s": 2.57,
+    "dauer_s": 3.3
+  },
+  "schnitt_nur_muster": "Vorlauf um 0,07 s gekürzt. Kurze Randblenden und Pegelabgleich.",
+  "filter": "../stimmfilter.py",
+  "pruefung": "Bei „Pflücker“ auf pf und die Endsilbe achten."
+}

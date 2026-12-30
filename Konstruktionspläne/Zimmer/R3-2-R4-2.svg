@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="420mm" height="297mm" viewBox="0 0 1260 891"><title>R3-2 + R4-2 · Rittersaal</title><style>text{font-family:Segoe UI,Arial,sans-serif}</style>
+<g id="sheet" inkscape:groupmode="layer" inkscape:label="Planrahmen">
+<rect x="0" y="0" width="1260" height="891" fill="#faf8f1"/>
+<text x="44" y="40" font-size="15" fill="#216864" font-weight="650" text-anchor="start">BURG FALKENSTEIN     /     2. OBERGESCHOSS</text>
+<text x="42" y="95" font-size="43" fill="#243e40" font-weight="600" text-anchor="start">Rittersaal</text>
+<text x="1215" y="91" font-size="32" fill="#216864" font-weight="600" text-anchor="end">R3-2 + R4-2</text>
+<path d="M42 121H1218 M856 146V770 M42 790H1218" fill="none" stroke="#91a79c" stroke-width="1.3"/>
+<text x="451" y="151" font-size="13" fill="#216864" font-weight="600" text-anchor="middle">A U S S E N S E I T E</text>
+<text x="451" y="752" font-size="13" fill="#216864" font-weight="600" text-anchor="middle">H O F S E I T E</text>
+</g>
+<g id="walls" inkscape:groupmode="layer" inkscape:label="Mauerwerk und Öffnungen">
+<g transform="translate(109.0 305.44444444444446) scale(62.77777777777777)">
+<rect x="-0.4" y="-0.20000000000000018" width="11.600000000000001" height="4.4" fill="#374e4f"/>
+<rect x="0" y="0" width="10.8" height="4.0" fill="#eee4cf"/>
+<rect x="0.8" y="-0.20100000000000018" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M0.8 -0.1420000000000001h.5 M0.8 -0.058000000000000086h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="3.9000000000000004" y="-0.20100000000000018" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M3.9000000000000004 -0.1420000000000001h.5 M3.9000000000000004 -0.058000000000000086h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="6.4" y="-0.20100000000000018" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M6.4 -0.1420000000000001h.5 M6.4 -0.058000000000000086h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="9.5" y="-0.20100000000000018" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M9.5 -0.1420000000000001h.5 M9.5 -0.058000000000000086h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="0.8" y="3.9989999999999997" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M0.8 4.058h.5 M0.8 4.1419999999999995h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="3.9000000000000004" y="3.9989999999999997" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M3.9000000000000004 4.058h.5 M3.9000000000000004 4.1419999999999995h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="6.4" y="3.9989999999999997" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M6.4 4.058h.5 M6.4 4.1419999999999995h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="9.5" y="3.9989999999999997" width="0.5" height="0.20200000000000018" fill="#d4f1f3"/>
+<path d="M9.5 4.058h.5 M9.5 4.1419999999999995h.5" fill="none" stroke="#226174" stroke-width="0.02"/>
+<rect x="-0.401" y="2.95" width="0.401" height="0.9" fill="#d7ad78"/>
+<text x="-0.201" y="3.4600000000000004" font-size="0.15" fill="#243e40" font-weight="650" text-anchor="middle">T2</text>
+<rect x="10.8" y="1.55" width="0.401" height="0.9" fill="#eee4cf"/>
+<g transform="translate(11.078000000000001 1.56) scale(1 -1)">
+<path d="M0 0L.213 .385" fill="none" stroke="#92502a" stroke-width="0.039"/>
+<path d="M0 -.44A.44 .44 0 0 1 .213 .385" fill="none" stroke="#92502a" stroke-width="0.015"/>
+</g>
+<g transform="translate(11.078000000000001 2.44) scale(1 1)">
+<path d="M0 0L.213 .385" fill="none" stroke="#92502a" stroke-width="0.039"/>
+<path d="M0 -.44A.44 .44 0 0 1 .213 .385" fill="none" stroke="#92502a" stroke-width="0.015"/>
+</g>
+</g></g>
+<g id="grid" inkscape:groupmode="layer" inkscape:label="Raster 0,50 m">
+<path d="M140.38888888888889 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M171.77777777777777 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M203.16666666666666 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M234.55555555555554 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M265.94444444444446 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M297.3333333333333 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M328.7222222222222 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M360.1111111111111 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M391.5 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M422.88888888888886 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M454.2777777777777 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M485.66666666666663 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M517.0555555555555 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M548.4444444444443 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M579.8333333333333 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M611.2222222222222 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M642.6111111111111 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M674.0 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M705.3888888888888 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M736.7777777777777 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M768.1666666666666 305.44444444444446v251.1111111111111" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 336.83333333333337h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 368.22222222222223h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 399.6111111111111h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 431.0h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 462.3888888888889h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 493.77777777777777h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+<path d="M109.0 525.1666666666666h678.0" fill="none" stroke="#d7cdb9" stroke-width="0.7"/>
+</g>
+<g id="furniture" inkscape:groupmode="layer" inkscape:label="Möbel">
+<g id="M1"><rect x="228.27777777777777" y="400.8666666666667" width="502.2222222222222" height="60.26666666666666" rx="3" stroke="#92502a" stroke-width="2" fill="#d7ae7b"/>
+<text x="504.49999999999994" y="436.0" font-size="16" fill="#243e40" font-weight="650" text-anchor="middle">01</text>
+</g>
+<g id="M2"><rect x="110.88333333333333" y="373.24444444444447" width="60.26666666666666" height="115.5111111111111" rx="3" stroke="#92502a" stroke-width="2" fill="#d7ae7b"/>
+<text x="141.01666666666665" y="436.0" font-size="16" fill="#243e40" font-weight="650" text-anchor="middle">02</text>
+</g>
+</g>
+<g id="chairs" inkscape:groupmode="layer" inkscape:label="Holzstühle und Gedecke">
+<rect x="240.0172222222222" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M240.20555555555552 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="253.38888888888886" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="290.2394444444444" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M290.42777777777775 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="303.6111111111111" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="340.46166666666664" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M340.65 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="353.8333333333333" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="390.6838888888889" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M390.8722222222222 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="404.05555555555554" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="440.90611111111104" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M441.0944444444444 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="454.2777777777777" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="491.1283333333333" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M491.3166666666666 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="504.49999999999994" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="541.3505555555555" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M541.5388888888889 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="554.7222222222222" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="591.5727777777777" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M591.7611111111111 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="604.9444444444443" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="641.7949999999998" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M641.9833333333332 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="655.1666666666665" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="692.0172222222221" y="373.2444444444444" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M692.2055555555555 375.12777777777774h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="705.3888888888888" cy="412.7944444444444" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="240.0172222222222" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M240.20555555555552 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="253.38888888888886" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="290.2394444444444" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M290.42777777777775 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="303.6111111111111" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="340.46166666666664" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M340.65 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="353.8333333333333" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="390.6838888888889" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M390.8722222222222 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="404.05555555555554" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="440.90611111111104" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M441.0944444444444 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="454.2777777777777" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="491.1283333333333" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M491.3166666666666 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="504.49999999999994" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="541.3505555555555" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M541.5388888888889 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="554.7222222222222" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="591.5727777777777" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M591.7611111111111 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="604.9444444444443" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="641.7949999999998" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M641.9833333333332 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="655.1666666666665" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+<rect x="692.0172222222221" y="461.1333333333333" width="26.74333333333333" height="27.62222222222222" fill="#bb895a"/>
+<path d="M692.2055555555555 486.87222222222226h26.366666666666664" fill="none" stroke="#243e40" stroke-width="3"/>
+<circle cx="705.3888888888888" cy="449.2055555555556" r="7.847222222222221" fill="#fdf5db" stroke="#92502a"/>
+</g>
+<g id="pictures" inkscape:groupmode="layer" inkscape:label="Wandgemälde">
+<path d="M209.44444444444446 309.44444444444446 h125.55555555555554" fill="none" stroke="#216864" stroke-width="7"/>
+<path d="M415.35555555555555 309.44444444444446 h65.28888888888889" fill="none" stroke="#216864" stroke-width="7"/>
+<path d="M560.9999999999999 552.5555555555555 h125.55555555555554" fill="none" stroke="#216864" stroke-width="7"/>
+<path d="M415.35555555555555 552.5555555555555 h65.28888888888889" fill="none" stroke="#216864" stroke-width="7"/>
+<path d="M217 758h37" fill="none" stroke="#216864" stroke-width="7"/>
+<text x="264" y="763" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Wandgemälde</text>
+</g>
+<g id="items" inkscape:groupmode="layer" inkscape:label="Fundorte">
+</g>
+<g id="lights" inkscape:groupmode="layer" inkscape:label="Kerzen und Laternen">
+<g><title>Kerzenhalter</title><circle cx="278.5" cy="431.0" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="278.5" cy="431.0" r="3" fill="#243e40"/></g>
+<g><title>Dreiarmiger Leuchter</title><circle cx="378.9444444444444" cy="431.0" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="378.9444444444444" cy="431.0" r="3" fill="#243e40"/></g>
+<g><title>Kerzenhalter</title><circle cx="479.38888888888886" cy="431.0" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="479.38888888888886" cy="431.0" r="3" fill="#243e40"/></g>
+<g><title>Dreiarmiger Leuchter</title><circle cx="579.8333333333333" cy="431.0" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="579.8333333333333" cy="431.0" r="3" fill="#243e40"/></g>
+<g><title>Kerzenhalter</title><circle cx="680.2777777777777" cy="431.0" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="680.2777777777777" cy="431.0" r="3" fill="#243e40"/></g>
+</g>
+<g id="notes" inkscape:groupmode="layer" inkscape:label="Maße und Legende">
+<path d="M109.0 687v12h678.0v-12 M51.0 305.44444444444446h-9v251.1111111111111h9" fill="none" stroke="#216864" stroke-width="1.3"/>
+<text x="448" y="718" font-size="14" fill="#216864" font-weight="600" text-anchor="middle">10,80 m</text>
+<g transform="translate(35.0 431) rotate(-90)">
+<text x="0" y="0" font-size="14" fill="#216864" font-weight="600" text-anchor="middle">4,00 m</text>
+</g>
+<text x="885" y="167" font-size="15" fill="#216864" font-weight="650" text-anchor="start">RAUMDATEN</text>
+<text x="885" y="202" font-size="17" fill="#243e40" font-weight="400" text-anchor="start">Festmähler und Versammlungen</text>
+<text x="885" y="234" font-size="18" fill="#243e40" font-weight="600" text-anchor="start">10,80 × 4,00 m innen</text>
+<text x="885" y="262" font-size="14" fill="#243e40" font-weight="400" text-anchor="start">Fußboden  +5,60 m  ·  Außen/Hof 0,20 m</text>
+<text x="885" y="279" font-size="14" fill="#92502a" font-weight="600" text-anchor="start">Geräucherte Eiche</text>
+<path d="M885 287H1216" fill="none" stroke="#c8d0c8" stroke-width="1.3"/>
+<text x="885" y="316" font-size="15" fill="#216864" font-weight="650" text-anchor="start">ZUGÄNGE</text>
+<text x="885" y="347" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Zugang im Geschoss</text>
+<text x="885" y="376" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Links   ·   Steg T2   /   0,90 m</text>
+<text x="885" y="401" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Rechts   ·   Turmtür T3   /   0,90 m</text>
+<path d="M885 424H1216" fill="none" stroke="#c8d0c8" stroke-width="1.3"/>
+<text x="885" y="457" font-size="15" fill="#216864" font-weight="650" text-anchor="start">MÖBEL UND EINBAUTEN</text>
+<text x="885" y="494" font-size="15" fill="#92502a" font-weight="650" text-anchor="start">01</text>
+<text x="920" y="494" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Rittertafel</text>
+<text x="1215" y="494" font-size="14" fill="#216864" font-weight="400" text-anchor="end">8,00 × 0,96</text>
+<text x="885" y="522" font-size="15" fill="#92502a" font-weight="650" text-anchor="start">02</text>
+<text x="920" y="522" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Offener Kamin</text>
+<text x="1215" y="522" font-size="14" fill="#216864" font-weight="400" text-anchor="end">0,96 × 1,84</text>
+<path d="M885 631H1216" fill="none" stroke="#c8d0c8" stroke-width="1.3"/>
+<text x="885" y="565" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">20 Holzstühle mit Gedecken</text>
+<text x="885" y="592" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Gekreuzte Schwerter über dem Kamin</text>
+<text x="885" y="659" font-size="15" fill="#216864" font-weight="650" text-anchor="start">FUNDORTE</text>
+<circle cx="237.06666666666666" cy="431.0" r="12" fill="#216864" stroke="#faf8f1" stroke-width="2"/>
+<text x="237.06666666666666" y="435.0" font-size="12" fill="#faf8f1" font-weight="650" text-anchor="middle">P1</text>
+<circle cx="454.2777777777777" cy="413.4222222222222" r="12" fill="#216864" stroke="#faf8f1" stroke-width="2"/>
+<text x="454.2777777777777" y="417.4222222222222" font-size="12" fill="#faf8f1" font-weight="650" text-anchor="middle">P2</text>
+<circle cx="454.2777777777777" cy="431.0" r="12" fill="#216864" stroke="#faf8f1" stroke-width="2"/>
+<text x="454.2777777777777" y="435.0" font-size="12" fill="#faf8f1" font-weight="650" text-anchor="middle">P3</text>
+<text x="885" y="804" font-size="14" fill="#216864" font-weight="600" text-anchor="start">P · 21. Gedeck, Siegel und drei Pokale</text>
+<circle cx="55" cy="758" r="8" fill="#ffe1a0" stroke="#92502a" stroke-width="2"/><circle cx="55" cy="758" r="3" fill="#243e40"/>
+<text x="72" y="763" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Kerze mit Halter</text>
+<text x="44" y="832" font-size="16" fill="#243e40" font-weight="400" text-anchor="start">Raster 0,50 m   ·   Maße in Metern   ·   Blick vom Innenhof zur Außenwand</text>
+<text x="1215" y="832" font-size="14" fill="#216864" font-weight="650" text-anchor="end">EINRICHTUNGSENTWURF</text>
+<text x="44" y="860" font-size="14" fill="#216864" font-weight="400" text-anchor="start">Fenster 0,50 m   ·   Die Lage der Öffnungen folgt dem jeweiligen Geschossplan.</text>
+</g></svg>

@@ -1,0 +1,62 @@
+{
+  "Finn": {
+    "name": "Finn",
+    "voice_id": "voice_6b3559213cc08191a01a1d78a8ab22fd",
+    "profil": "Finn/Spracheinstellung.json",
+    "muster": "Finn/Sprache.wav"
+  },
+  "Oskar": {
+    "name": "Oskar",
+    "voice_id": "voice_6b355a5a57e081918348daa9afed121d",
+    "profil": "Oskar/Spracheinstellung.json",
+    "muster": "Oskar/Sprache.wav"
+  },
+  "Emma": {
+    "name": "Emma",
+    "voice_id": "voice_6b355a3dcc588191b84b1b51e4c7a906",
+    "profil": "Emma/Spracheinstellung.json",
+    "muster": "Emma/Sprache.wav"
+  },
+  "Lina": {
+    "name": "Lina",
+    "voice_id": "voice_6b355a49b29481919f4b4ec37e7c6963",
+    "profil": "Lina/Spracheinstellung.json",
+    "muster": "Lina/Sprache.wav"
+  },
+  "Torwaerter": {
+    "name": "Torwärter",
+    "voice_id": "voice_6b355a641dbc81919095203e16f5fbcc",
+    "profil": "Torwaerter/Spracheinstellung.json",
+    "muster": "Torwaerter/Sprache.wav"
+  },
+  "Konrad": {
+    "name": "Freiherr Konrad",
+    "voice_id": "voice_6b355a54b8ac8191a206920c91bc2ec8",
+    "profil": "Konrad/Spracheinstellung.json",
+    "muster": "Konrad/Sprache.wav"
+  },
+  "Adelheid": {
+    "name": "Freifrau Adelheid",
+    "voice_id": "voice_6b355a7085b881919bd010fdbd9189af",
+    "profil": "Adelheid/Spracheinstellung.json",
+    "muster": "Adelheid/Sprache.wav"
+  },
+  "Mortimer": {
+    "name": "Magister Mortimer",
+    "voice_id": "voice_6b355a6a582081918fc7818c8332c5b7",
+    "profil": "Mortimer/Spracheinstellung.json",
+    "muster": "Mortimer/Sprache.wav"
+  },
+  "Theobald": {
+    "name": "Sir Theobald",
+    "voice_id": "voice_6b355a641dbc81919095203e16f5fbcc",
+    "profil": "Theobald/Spracheinstellung.json",
+    "muster": "Theobald/Sprache.wav"
+  },
+  "Alien": {
+    "name": "Außerirdischer",
+    "voice_id": "voice_6b355a7578548191bdf48ec3f7c45d95",
+    "profil": "Alien/Spracheinstellung.json",
+    "muster": "Alien/Sprache.wav"
+  }
+}

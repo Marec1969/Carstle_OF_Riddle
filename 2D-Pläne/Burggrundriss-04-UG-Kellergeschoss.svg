@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1260 891">
+<title>Burg Falkenstein · Kellergeschoss und Turm T4</title>
+<style>
+text{font-family:"Segoe UI",sans-serif;fill:#283e40;font-size:16px}
+.head{font-family:Georgia,serif;font-size:42px}
+.cap{font-size:13px;font-weight:700;letter-spacing:1.6px;fill:#216864}
+.name{font-family:Georgia,serif;font-size:21px}
+.dim{font-size:14px;fill:#526969}
+.rust{fill:#93471e}
+.rule{stroke:#b8bcad;fill:none}
+</style>
+<rect width="1260" height="891" fill="#faf8f1"/>
+<text x="50" y="46" class="cap">BURG FALKENSTEIN   /   GRUNDRISS 04</text>
+<text x="48" y="101" class="head">Kellergeschoss</text>
+<text x="1210" y="52" text-anchor="end" class="cap">UG   /   ENTWURF 03</text>
+<text x="1210" y="96" text-anchor="end">1 : 80 bei Druck auf A3 · Maße in Metern</text>
+<path class="rule" d="M50 127H1210 M774 162V794 M50 831H1210"/>
+<!-- T4 ist der Nullpunkt. Eine Zeichnungseinheit innerhalb dieser Gruppe entspricht einem Meter. -->
+<g transform="translate(202 687) scale(37.5)">
+<g fill="#374e4f">
+<rect x="-2.2" y="-13.8" width="4.4" height="12.42"/>
+<rect x="1.38" y="-2.2" width="12.42" height="4.4"/>
+<circle r="2.6"/>
+</g>
+<g fill="#eee4cf">
+<rect x="-2" y="-13.4" width="4" height="5.2"/>
+<rect x="-2" y="-7.8" width="4" height="5.2"/>
+<rect x="2.6" y="-2" width="5.2" height="4"/>
+<rect fill="#dbeff6" x="8.2" y="-2" width="5.2" height="4"/>
+<path d="M-.45 -8.3h.9v.6h-.9z M7.7 -.45h.6v.9h-.6z"/>
+</g>
+<circle r="2.2" fill="#d6e5db"/>
+<path fill="#eee4cf" d="M-.45 -2.63h.9v.55h-.9z M2.08 -.45h.55v.9h-.55z"/>
+<path fill="#dbeff6" d="M-2 -13.4h4v5.2h-4z M-2 -7.8h4v5.2h-4z M-.45 -8.3h.9v.6h-.9z"/>
+<path stroke="#2285a1" stroke-width=".08" d="M-1.8 -13.2h3.6 M-1.8 -7.55v4.7 M1.8 -7.55v4.7 M8.45 -1.8h4.7 M8.45 1.8h4.7"/>
+<path d="M2.4 -.45v.9 M8 -.45v.9" stroke="#304650" stroke-width=".22"/>
+<path d="M2.4 -.45v.9 M8 -.45v.9" stroke="#99b5c4" stroke-width=".11"/>
+<g transform="translate(5.2 0)" stroke="#93471e">
+<rect x="-.5" y="-.5" width="1" height="1" fill="#faf2dd" stroke-dasharray=".14 .07" stroke-width=".047"/>
+<path d="M-.14 -.04v-.1a.14 .14 0 0 1 .28 0v.1" fill="none" stroke-width=".055"/>
+<rect x="-.23" y="-.06" width=".46" height=".32" rx=".04" fill="#93471e" stroke="none"/>
+<circle cy=".08" r=".055" fill="#faf2dd" stroke="none"/>
+</g>
+</g>
+<g text-anchor="middle">
+<text x="202" y="245" class="cap">UNTER R8</text><text x="202" y="276" class="name">Computer-<tspan x="202" dy="23">kontrollraum</tspan></text>
+<text x="202" y="330" class="dim">20,8 m²</text>
+<text x="202" y="472" class="cap">UNTER R7</text><text x="202" y="499" class="name" style="font-size:17px">OP</text>
+<text x="202" y="528" class="dim">20,8 m²</text>
+<text x="607" y="667" class="cap">UNTER R5</text><text x="607" y="694" class="name" style="font-size:17px">Elektroniklabor</text>
+<text x="607" y="723" class="dim">20,8 m²</text>
+<text x="397" y="626" class="cap">UNTER R6</text><text x="397" y="653" class="name">Zugangsraum</text>
+
+<g class="rust" style="font-weight:bold"><text x="331" y="693" class="rust">Code</text><text x="457" y="693" class="rust">Schlüssel</text></g>
+<text x="397" y="731" class="rust" style="font-size:14px">Luke im EG</text>
+<text x="397" y="751" class="dim">20,8 m²</text>
+<circle cx="202" cy="652" r="11" fill="none" stroke="#216864" stroke-width="2"/>
+<circle cx="202" cy="652" r="3.5" fill="#216864"/>
+<text x="202" y="690" class="name">T4</text>
+<text x="202" y="712" class="dim">Blick nach oben</text>
+<text x="202" y="733" class="dim">Ø 4,40</text>
+<path class="rule" d="M127 166V148M277 166V148M127 155H171M233 155H277M111 184.5H82M111 379.5H82M111 394.5H82M111 589.5H82M91 184.5V589.5M299.5 778V810M494.5 778V810M509.5 778V810M704.5 778V810M299.5 801H704.5"/>
+<text x="202" y="160" class="dim">4,00</text>
+<text transform="translate(80 282) rotate(-90)" class="dim">5,20</text>
+<text transform="translate(80 492) rotate(-90)" class="dim">5,20</text>
+<text x="397" y="822" class="dim">5,20</text><text x="607" y="822" class="dim">5,20</text>
+<text x="509" y="202" class="cap">LAGE UNTER DEM ERDGESCHOSS</text>
+<g transform="translate(390 251)">
+<path d="M0 0H238V238H0Z" fill="none" stroke="#deded3" stroke-width="48"/>
+<path d="M0 32V238H206" stroke="#47827a" stroke-width="48" fill="none"/>
+<path stroke="#faf8f1" stroke-width="3" d="M-24 119H24M119 214V262"/>
+<g fill="#e1e2d7" stroke="#faf8f1" stroke-width="3">
+<circle r="32"/><circle cx="238" r="32" fill="#eed8bb"/><circle cx="238" cy="238" r="32"/><circle cy="238" r="32" fill="#47827a"/>
+</g>
+<text y="6">T1</text><text x="238" y="6" class="rust">T2</text><text x="238" y="244">T3</text>
+<g style="font-weight:600">
+<text y="244" style="fill:white">T4</text><text y="81" style="fill:white">R8</text><text y="168" style="fill:white">R7</text>
+<text x="76" y="244" style="fill:white">R6</text><text x="162" y="244" style="fill:white">R5</text>
+</g>
+<text x="119" y="115" class="name">Innenhof</text>
+<text x="119" y="139" class="dim">ohne Keller</text>
+</g>
+<text x="509" y="557" class="dim">Grün zeigt die Lage des Kellers im EG-Plan.</text>
+</g>
+<text x="816" y="182" class="cap">01   /   VERSTECKTER ZUGANG</text>
+<text x="816" y="222" class="name">Bodenluke in der Waffenkammer</text>
+<text x="816" y="253">Die Luke liegt verborgen im Boden von R6.</text>
+<text x="816" y="277">Sie ist verschlossen. Die gestrichelte Kontur</text>
+<text x="816" y="301">zeigt ihre Lage über dem Zugangsraum.</text>
+<path class="rule" d="M816 331H1210M816 498H1210M816 666H1210"/>
+<text x="816" y="369" class="cap rust">02   /   SCHLÜSSEL</text>
+<text x="816" y="409" class="name">Obere Turmkammer von T2</text>
+<text x="816" y="440">Der Schlüssel liegt ganz oben in T2. Die</text>
+<text x="816" y="464">Ranke der Wunderbohne soll dorthin führen.</text>
+<text x="816" y="536" class="cap">03   /   TURM T4</text>
+<text x="816" y="576" class="name">Freier Blick bis zur Turmspitze</text>
+<text x="816" y="607">T4 reicht bis ins Kellergeschoss. Der Schacht</text>
+<text x="816" y="631">bleibt leer, ohne Treppe und Zwischenböden.</text>
+<text x="816" y="705" class="cap">04   /   SICHERHEITSTÜREN AUS STAHL</text>
+<text x="816" y="741">Zugangsraum → T4 · Codeschloss</text>
+<text x="816" y="766">Zugangsraum → Labor · Schlüsselschloss</text>
+<text x="816" y="794" class="dim">Beide Türöffnungen sind 0,90 m breit.</text>
+<text x="50" y="867" class="dim">Erdgeschoss über den Kellerräumen · R5 Bäckerei · R6 Waffenkammer · R7 Stall · R8 Schmiede</text>
+<path d="M1008 855h187.5" stroke="#374e4f" stroke-width="6"/>
+<path d="M1045.5 855h37.5m37.5 0h37.5" stroke="#faf8f1" stroke-width="4"/>
+<text x="1005" y="877" class="dim">0</text><text x="1042" y="877" class="dim">1</text><text x="1180" y="877" class="dim">5 m</text>
+</svg>
